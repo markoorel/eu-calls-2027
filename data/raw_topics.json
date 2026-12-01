@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T03:21:58Z",
+ "fetched_at": "2026-12-01T04:22:07Z",
  "source": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
  "query": {
   "bool": {
@@ -22,8 +22,8 @@
    ]
   }
  },
- "total_results": 1039,
- "topic_count": 1038,
+ "total_results": 1041,
+ "topic_count": 1040,
  "topics": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/CEF-E-2023-PCI-STUDIES.json",
@@ -14857,7 +14857,19 @@
     ],
     "keywords": [
      "HORIZON-BRIDGING-2027-05-01",
-     "HORIZON-BRIDGING-2027-05"
+     "HORIZON-BRIDGING-2027-05",
+     "Business support services",
+     "Doctoral or equivalent",
+     "Equal opportunities",
+     "Gender in innovation development",
+     "Identification of skills needs",
+     "Innovation Management Consulting",
+     "Innovation and diversity (e.g. gender)",
+     "Innovation management",
+     "Innovation support services",
+     "Promotion of employability",
+     "Related to SME and start-up support",
+     "SME support"
     ],
     "language": [
      "en"
@@ -14881,15 +14893,15 @@
      "HORIZON-BRIDGING-2027-05-01"
     ],
     "programmeDivision": [
-     "43108473",
+     "43108390",
      "43108394",
-     "43108390"
+     "43108473"
     ],
     "crossCuttingPriorities": [
-     "SocInnov",
-     "INCO",
-     "DigitalAgenda",
      "SSH",
+     "SocInnov",
+     "DigitalAgenda",
+     "INCO",
      "AI"
     ],
     "programmePeriod": [
@@ -14901,7 +14913,18 @@
     "typesOfAction": [
      "HORIZON Coordination and Support Actions"
     ],
-    "tags": [],
+    "tags": [
+     "Capacity building",
+     "EEN",
+     "Enterprise Europe Network",
+     "Financial Support for Third Parties",
+     "Gender Equality in R&I",
+     "MSCA",
+     "Marie Skłodowska-Curie Actions",
+     "Researcher mobility",
+     "SME support scheme",
+     "Skills shortages"
+    ],
     "budgetOverview": [
      "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116242\":[{\"action\":\"HORIZON-BRIDGING-2027-05-01 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":30000000,\"maxContribution\":30000000,\"budgetYearMap\":{\"2027\":\"30000000\"},\"plannedOpeningDate\":\"2026-12-01\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-03\"]}]}}"
     ],
@@ -14912,7 +14935,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -26310,10 +26333,10 @@
      "43120193"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
      "INCO",
-     "PART-COPROGR",
-     "AI"
+     "AI",
+     "DigitalAgenda",
+     "PART-COPROGR"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -26377,9 +26400,9 @@
      "43120193"
     ],
     "crossCuttingPriorities": [
+     "AI",
      "DigitalAgenda",
-     "PART-COPROGR",
-     "AI"
+     "PART-COPROGR"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -26443,10 +26466,10 @@
      "43120193"
     ],
     "crossCuttingPriorities": [
+     "AI",
      "DigitalAgenda",
      "PART-COPROGR",
-     "PART-COPROGR",
-     "AI"
+     "PART-COPROGR"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -26511,8 +26534,8 @@
     ],
     "crossCuttingPriorities": [
      "PART-COPROGR",
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -26576,9 +26599,9 @@
      "43120193"
     ],
     "crossCuttingPriorities": [
+     "INCO",
      "DigitalAgenda",
-     "AI",
-     "INCO"
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -26642,8 +26665,8 @@
      "43120193"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
      "INCO",
+     "DigitalAgenda",
      "AI"
     ],
     "programmePeriod": [
@@ -26709,8 +26732,8 @@
     ],
     "crossCuttingPriorities": [
      "DigitalAgenda",
-     "AI",
      "PART-COPROGR",
+     "AI",
      "PART-COPROGR"
     ],
     "programmePeriod": [
@@ -56050,6 +56073,70 @@
    }
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+   "reference": "53132833TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-01T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+     "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Design Ecosystem and Enabling Quantum Design Tools Innovation"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA"
+    ],
+    "callTitle": [
+     "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA"
+    ],
+    "programmeDivision": [
+     "43108390",
+     "43108541",
+     "43120193"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-31T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Research and Innovation Actions"
+    ],
+    "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"117062\":[{\"action\":\"HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2026\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-01\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-01T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-QML-07-01",
    "reference": "51348921TOPICSen",
    "metadata": {
@@ -64123,8 +64210,8 @@
      "43120193"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -68626,6 +68713,66 @@
     ],
     "status": [
      "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/LIFE-2027-CET-ENERCOMFACILITY",
+   "reference": "52804119TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-01T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "LIFE-2027-CET-ENERCOMFACILITY",
+     "LIFE-2027-CET-ENERCOMFACILITY"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "European Energy Communities Facility"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "LIFE-2027-CET-ENERCOMFACILITY"
+    ],
+    "callTitle": [
+     "European Energy Communities Facility"
+    ],
+    "frameworkProgramme": [
+     "43252405"
+    ],
+    "identifier": [
+     "LIFE-2027-CET-ENERCOMFACILITY"
+    ],
+    "programmeDivision": [
+     "45288977"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-02T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "LIFE Project Grants"
+    ],
+    "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116141\":[{\"action\":\"LIFE-2027-CET-ENERCOMFACILITY - LIFE-PJG LIFE Project Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-01\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-02\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-01T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
     ]
    }
   },
