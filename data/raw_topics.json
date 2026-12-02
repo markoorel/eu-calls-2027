@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T04:22:07Z",
+ "fetched_at": "2026-12-02T04:34:31Z",
  "source": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
  "query": {
   "bool": {
@@ -22,8 +22,8 @@
    ]
   }
  },
- "total_results": 1041,
- "topic_count": 1040,
+ "total_results": 1023,
+ "topic_count": 1022,
  "topics": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/CEF-E-2023-PCI-STUDIES.json",
@@ -806,8 +806,8 @@
      "43437664"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -944,8 +944,8 @@
      "43437664"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -1081,8 +1081,8 @@
      "43437664"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -1218,8 +1218,8 @@
      "43437664"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -1360,8 +1360,8 @@
      "43437664"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -1476,8 +1476,8 @@
      "43437691"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -2336,97 +2336,6 @@
     ],
     "budgetOverview": [
      "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"115561\":[{\"action\":\"CREA-MEDIA-2027-CODEV - CREA-LS CREA Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"12500000\"},\"plannedOpeningDate\":\"2026-09-30\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-02\"]}]}}"
-    ],
-    "startDate": [
-     "2026-09-30T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-DEVSLATE",
-   "reference": "52519120TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-09-30T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "CREA-MEDIA-2027-DEVSLATE",
-     "CREA-MEDIA-2027-DEVSLATE",
-     "Animation",
-     "Audiovisual Production",
-     "Cinema",
-     "Creative Europe",
-     "Development of audiovisual works",
-     "Documentary",
-     "Feature film",
-     "Fiction",
-     "Film Production - Media",
-     "Immersive audiovisual projects",
-     "International co-production",
-     "Producers",
-     "Production of audiovisual content",
-     "Script Development / Consulting / Film Director - Media",
-     "Short films",
-     "TV series",
-     "Television",
-     "VOD",
-     "Virtual Reality",
-     "Web-series",
-     "film"
-    ],
-    "language": [
-     "en"
-    ],
-    "title": [
-     "European slate development"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "CREA-MEDIA-2027-DEVSLATE"
-    ],
-    "callTitle": [
-     "European slate development"
-    ],
-    "frameworkProgramme": [
-     "43251814"
-    ],
-    "identifier": [
-     "CREA-MEDIA-2027-DEVSLATE"
-    ],
-    "programmeDivision": [
-     "43435049"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "typesOfAction": [
-     "CREA Lump Sum Grants"
-    ],
-    "tags": [
-     "Animation",
-     "Documentary",
-     "European Films",
-     "European slate development",
-     "Fiction",
-     "TV series"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"115581\":[{\"action\":\"CREA-MEDIA-2027-DEVSLATE - CREA-LS CREA Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"22374320\"},\"plannedOpeningDate\":\"2026-09-30\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
     ],
     "startDate": [
      "2026-09-30T00:00:00.000+0000"
@@ -5018,130 +4927,6 @@
     ],
     "startDate": [
      "2026-10-15T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-JU-CHIPS-2026-AI-GFP",
-   "reference": "51665634TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-07-07T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "DIGITAL-JU-CHIPS-2026-AI-GFP",
-     "DIGITAL-JU-CHIPS-2026-AI-GFP"
-    ],
-    "language": [
-     "en"
-    ],
-    "title": [
-     "AI compute evaluation and deployment platform for EU infrastructure"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "DIGITAL-JU-CHIPS-2026-AI-GFP"
-    ],
-    "callTitle": [
-     "DIGITAL-JU-CHIPS-2026-AI-GFP"
-    ],
-    "frameworkProgramme": [
-     "43152860"
-    ],
-    "identifier": [
-     "DIGITAL-JU-CHIPS-2026-AI-GFP"
-    ],
-    "programmeDivision": [
-     "43152869"
-    ],
-    "crossCuttingPriorities": [
-     "AI"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "typesOfAction": [
-     "DIGITAL JU Grants for Procurement"
-    ],
-    "tags": [],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"115289\":[{\"action\":\"DIGITAL-JU-CHIPS-2026-AI-GFP - DIGITAL-JU-GP DIGITAL JU Grants for Procurement\",\"expectedGrants\":1,\"minContribution\":50000000,\"maxContribution\":70000000,\"budgetYearMap\":{\"2026\":\"70000000\"},\"plannedOpeningDate\":\"2026-07-07\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ],
-    "startDate": [
-     "2026-07-07T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-JU-CHIPS-2026-AI1-SG",
-   "reference": "51665660TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-07-07T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "DIGITAL-JU-CHIPS-2026-AI1-SG",
-     "DIGITAL-JU-CHIPS-2026-AI1-SG"
-    ],
-    "language": [
-     "en"
-    ],
-    "title": [
-     "AI chip demonstrators for EU compute infrastructure"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "DIGITAL-JU-CHIPS-2026-AI1-SG"
-    ],
-    "callTitle": [
-     "DIGITAL-JU-CHIPS-2026-AI1-SG"
-    ],
-    "frameworkProgramme": [
-     "43152860"
-    ],
-    "identifier": [
-     "DIGITAL-JU-CHIPS-2026-AI1-SG"
-    ],
-    "programmeDivision": [
-     "43152869"
-    ],
-    "crossCuttingPriorities": [
-     "DigitalAgenda"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "typesOfAction": [
-     "DIGITAL JU Simple Grants"
-    ],
-    "tags": [],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"115290\":[{\"action\":\"DIGITAL-JU-CHIPS-2026-AI1-SG - DIGITAL-JU-SIMPLE DIGITAL JU Simple Grants\",\"expectedGrants\":10,\"minContribution\":500000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-07-07\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ],
-    "startDate": [
-     "2026-07-07T00:00:00.000+0000"
     ],
     "deadlineModel": [
      "single-stage"
@@ -11715,7 +11500,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -11797,7 +11582,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -11879,7 +11664,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -11961,7 +11746,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -12142,7 +11927,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -12631,7 +12416,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -13818,9 +13603,9 @@
      "43118846"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
      "SSH",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -13895,9 +13680,9 @@
      "43120821"
     ],
     "crossCuttingPriorities": [
+     "AI",
      "DigitalAgenda",
-     "SocInnov",
-     "AI"
+     "SocInnov"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -13976,11 +13761,11 @@
      "43120193"
     ],
     "crossCuttingPriorities": [
+     "AI",
      "EoscAndFairData",
      "DigitalAgenda",
      "NEB",
-     "SocInnov",
-     "AI"
+     "SocInnov"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -14048,8 +13833,8 @@
      "43120193"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -35276,346 +35061,6 @@
    }
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-11-D3-04",
-   "reference": "50129401TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-08-04T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-CL5-2026-11-D3-04",
-     "HORIZON-CL5-2026-11"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-CL5-2026-11"
-    ],
-    "callTitle": [
-     "ENERGY"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-CL5-2026-11-D3-04"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-08-04T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "title": [
-     "De-risking renewable fuel technologies through transnational pre-commercial procurement of renewable fuel industrial value chains"
-    ],
-    "programmeDivision": [
-     "43108390",
-     "43108541",
-     "43120821",
-     "43120835"
-    ],
-    "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "InnovationProcurement",
-     "AI"
-    ],
-    "typesOfAction": [
-     "HORIZON Pre-commercial Procurement"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"112897\":[{\"action\":\"HORIZON-CL5-2026-11-D3-06 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":4,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2026\":\"18000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112896\":[{\"action\":\"HORIZON-CL5-2026-11-D3-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6750000,\"maxContribution\":6750000,\"budgetYearMap\":{\"2026\":\"13500000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112899\":[{\"action\":\"HORIZON-CL5-2026-11-D3-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2026\":\"30000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112898\":[{\"action\":\"HORIZON-CL5-2026-11-D3-23 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2026\":\"30000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112900\":[{\"action\":\"HORIZON-CL5-2026-11-D3-04 - HORIZON-PCP HORIZON Pre-commercial Procurement\",\"expectedGrants\":1,\"minContribution\":40000000,\"maxContribution\":40000000,\"budgetYearMap\":{\"2026\":\"40000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-11-D3-05",
-   "reference": "50129441TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-08-04T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-CL5-2026-11-D3-05",
-     "HORIZON-CL5-2026-11"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-CL5-2026-11"
-    ],
-    "callTitle": [
-     "ENERGY"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-CL5-2026-11-D3-05"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-08-04T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "title": [
-     "Demonstration of solid biofuel supply and conversion to high efficiency CHP from fully sustainable regional value chains"
-    ],
-    "programmeDivision": [
-     "43108390",
-     "43108541",
-     "43120821",
-     "43120835"
-    ],
-    "crossCuttingPriorities": [
-     "RePowerEU",
-     "DigitalAgenda",
-     "SSH",
-     "AI"
-    ],
-    "typesOfAction": [
-     "HORIZON Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"112897\":[{\"action\":\"HORIZON-CL5-2026-11-D3-06 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":4,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2026\":\"18000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112896\":[{\"action\":\"HORIZON-CL5-2026-11-D3-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6750000,\"maxContribution\":6750000,\"budgetYearMap\":{\"2026\":\"13500000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112899\":[{\"action\":\"HORIZON-CL5-2026-11-D3-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2026\":\"30000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112898\":[{\"action\":\"HORIZON-CL5-2026-11-D3-23 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2026\":\"30000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112900\":[{\"action\":\"HORIZON-CL5-2026-11-D3-04 - HORIZON-PCP HORIZON Pre-commercial Procurement\",\"expectedGrants\":1,\"minContribution\":40000000,\"maxContribution\":40000000,\"budgetYearMap\":{\"2026\":\"40000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-11-D3-06",
-   "reference": "50129654TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-08-04T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-CL5-2026-11-D3-06",
-     "HORIZON-CL5-2026-11"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-CL5-2026-11"
-    ],
-    "callTitle": [
-     "ENERGY"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-CL5-2026-11-D3-06"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-08-04T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "title": [
-     "Resource assessment for deep sedimentary and basement reservoirs"
-    ],
-    "programmeDivision": [
-     "43108390",
-     "43108541",
-     "43120821",
-     "43120835"
-    ],
-    "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "SSH",
-     "AI",
-     "SocietalEngagement"
-    ],
-    "typesOfAction": [
-     "HORIZON  Research and Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"112897\":[{\"action\":\"HORIZON-CL5-2026-11-D3-06 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":4,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2026\":\"18000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112896\":[{\"action\":\"HORIZON-CL5-2026-11-D3-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6750000,\"maxContribution\":6750000,\"budgetYearMap\":{\"2026\":\"13500000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112899\":[{\"action\":\"HORIZON-CL5-2026-11-D3-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2026\":\"30000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112898\":[{\"action\":\"HORIZON-CL5-2026-11-D3-23 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2026\":\"30000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112900\":[{\"action\":\"HORIZON-CL5-2026-11-D3-04 - HORIZON-PCP HORIZON Pre-commercial Procurement\",\"expectedGrants\":1,\"minContribution\":40000000,\"maxContribution\":40000000,\"budgetYearMap\":{\"2026\":\"40000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-11-D3-14",
-   "reference": "50129721TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-08-04T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-CL5-2026-11-D3-14",
-     "HORIZON-CL5-2026-11"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-CL5-2026-11"
-    ],
-    "callTitle": [
-     "ENERGY"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-CL5-2026-11-D3-14"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-08-04T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "title": [
-     "Improved system design for innovative PV applications (EUPI-PV Partnership)"
-    ],
-    "programmeDivision": [
-     "43108390",
-     "43108541",
-     "43120821",
-     "43120835"
-    ],
-    "crossCuttingPriorities": [
-     "RePowerEU",
-     "DigitalAgenda",
-     "SSH",
-     "AI",
-     "PART-COPROGR"
-    ],
-    "typesOfAction": [
-     "HORIZON Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"112897\":[{\"action\":\"HORIZON-CL5-2026-11-D3-06 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":4,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2026\":\"18000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112896\":[{\"action\":\"HORIZON-CL5-2026-11-D3-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6750000,\"maxContribution\":6750000,\"budgetYearMap\":{\"2026\":\"13500000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112899\":[{\"action\":\"HORIZON-CL5-2026-11-D3-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2026\":\"30000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112898\":[{\"action\":\"HORIZON-CL5-2026-11-D3-23 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2026\":\"30000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112900\":[{\"action\":\"HORIZON-CL5-2026-11-D3-04 - HORIZON-PCP HORIZON Pre-commercial Procurement\",\"expectedGrants\":1,\"minContribution\":40000000,\"maxContribution\":40000000,\"budgetYearMap\":{\"2026\":\"40000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-11-D3-23",
-   "reference": "50129993TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-08-04T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-CL5-2026-11-D3-23",
-     "HORIZON-CL5-2026-11"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-CL5-2026-11"
-    ],
-    "callTitle": [
-     "ENERGY"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-CL5-2026-11-D3-23"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-08-04T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "title": [
-     "Data sharing to support the training and development of AI foundation models in the energy sector"
-    ],
-    "programmeDivision": [
-     "43108390",
-     "43108541",
-     "43120821",
-     "43121058"
-    ],
-    "crossCuttingPriorities": [
-     "RePowerEU",
-     "DigitalAgenda",
-     "EoscAndFairData",
-     "AI"
-    ],
-    "typesOfAction": [
-     "HORIZON Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"112897\":[{\"action\":\"HORIZON-CL5-2026-11-D3-06 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":4,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2026\":\"18000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112896\":[{\"action\":\"HORIZON-CL5-2026-11-D3-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6750000,\"maxContribution\":6750000,\"budgetYearMap\":{\"2026\":\"13500000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112899\":[{\"action\":\"HORIZON-CL5-2026-11-D3-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2026\":\"30000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112898\":[{\"action\":\"HORIZON-CL5-2026-11-D3-23 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2026\":\"30000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"112900\":[{\"action\":\"HORIZON-CL5-2026-11-D3-04 - HORIZON-PCP HORIZON Pre-commercial Procurement\",\"expectedGrants\":1,\"minContribution\":40000000,\"maxContribution\":40000000,\"budgetYearMap\":{\"2026\":\"40000000\"},\"plannedOpeningDate\":\"2026-08-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ]
-   }
-  },
-  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-07",
    "reference": "50129614TOPICSen",
    "metadata": {
@@ -49139,147 +48584,6 @@
    }
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-PRIZE-WIP",
-   "reference": "52395722TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-09-02T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-EIC-2026-PRIZE-WIP",
-     "HORIZON-EIC-2026-PRIZE-WIP",
-     "Gender in innovation development",
-     "Innovation and diversity (e.g. gender)",
-     "Innovation policy",
-     "Related to SME and start-up support"
-    ],
-    "language": [
-     "en"
-    ],
-    "title": [
-     "The European Prize for Women Innovators"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-EIC-2026-PRIZE-WIP"
-    ],
-    "callTitle": [
-     "The European Prize for Women Innovators"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-EIC-2026-PRIZE-WIP"
-    ],
-    "programmeDivision": [
-     "43121697",
-     "43108390",
-     "43121633",
-     "43121666",
-     "43121687"
-    ],
-    "crossCuttingPriorities": [],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "typesOfAction": [
-     "HORIZON Recognition Prize"
-    ],
-    "tags": [
-     "EIC",
-     "gender",
-     "innovation",
-     "women",
-     "women innovators"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"115521\":[{\"action\":\"HORIZON-EIC-2026-PRIZE-WIP-RisingInnovators - HORIZON-RPr HORIZON Recognition Prize\",\"expectedGrants\":3,\"minContribution\":20000,\"maxContribution\":50000,\"budgetYearMap\":{\"2026\":\"100000\"},\"plannedOpeningDate\":\"2026-09-02\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"115444\":[{\"action\":\"HORIZON-EIC-2026-PRIZE-WIP - HORIZON-RPr HORIZON Recognition Prize\",\"expectedGrants\":3,\"minContribution\":50000,\"maxContribution\":100000,\"budgetYearMap\":{\"2026\":\"220000\"},\"plannedOpeningDate\":\"2026-09-02\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ],
-    "startDate": [
-     "2026-09-02T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-PRIZE-WIP-RisingInnovators",
-   "reference": "52503133TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-09-02T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-EIC-2026-PRIZE-WIP-RisingInnovators",
-     "HORIZON-EIC-2026-PRIZE-WIP",
-     "Gender in innovation development",
-     "Innovation and diversity (e.g. gender)",
-     "Innovation policy",
-     "Related to SME and start-up support"
-    ],
-    "language": [
-     "en"
-    ],
-    "title": [
-     "Rising Innovators category"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-EIC-2026-PRIZE-WIP"
-    ],
-    "callTitle": [
-     "The European Prize for Women Innovators"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-EIC-2026-PRIZE-WIP-RisingInnovators"
-    ],
-    "programmeDivision": [
-     "43108390",
-     "43121633",
-     "43121666",
-     "43121687"
-    ],
-    "crossCuttingPriorities": [],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "typesOfAction": [
-     "HORIZON Recognition Prize"
-    ],
-    "tags": [],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"115521\":[{\"action\":\"HORIZON-EIC-2026-PRIZE-WIP-RisingInnovators - HORIZON-RPr HORIZON Recognition Prize\",\"expectedGrants\":3,\"minContribution\":20000,\"maxContribution\":50000,\"budgetYearMap\":{\"2026\":\"100000\"},\"plannedOpeningDate\":\"2026-09-02\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"115444\":[{\"action\":\"HORIZON-EIC-2026-PRIZE-WIP - HORIZON-RPr HORIZON Recognition Prize\",\"expectedGrants\":3,\"minContribution\":50000,\"maxContribution\":100000,\"budgetYearMap\":{\"2026\":\"220000\"},\"plannedOpeningDate\":\"2026-09-02\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ],
-    "startDate": [
-     "2026-09-02T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ]
-   }
-  },
-  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2027-ACCELERATOR-01",
    "reference": "52867543TOPICSen",
    "metadata": {
@@ -49375,7 +48679,8 @@
     "programmeDivision": [
      "43121682",
      "43121666",
-     "43121633"
+     "43121633",
+     "43108390"
     ],
     "crossCuttingPriorities": [],
     "programmePeriod": [
@@ -49400,7 +48705,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -50256,68 +49561,6 @@
     ],
     "status": [
      "31094501"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP",
-   "reference": "52395682TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-09-02T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP",
-     "HORIZON-EIT-2026-PRIZE-WIP"
-    ],
-    "language": [
-     "en"
-    ],
-    "title": [
-     "Women Leadership Category"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-EIT-2026-PRIZE-WIP"
-    ],
-    "callTitle": [
-     "The European Prize for Women Innovators"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP"
-    ],
-    "programmeDivision": [
-     "43121697",
-     "43108390",
-     "43121633"
-    ],
-    "crossCuttingPriorities": [],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "typesOfAction": [
-     "HORIZON Recognition Prize"
-    ],
-    "tags": [],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"115442\":[{\"action\":\"HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP - HORIZON-RPr HORIZON Recognition Prize\",\"expectedGrants\":3,\"minContribution\":20000,\"maxContribution\":50000,\"budgetYearMap\":{\"2026\":\"100000\"},\"plannedOpeningDate\":\"2026-09-02\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ],
-    "startDate": [
-     "2026-09-02T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
     ]
    }
   },
@@ -56127,6 +55370,138 @@
     ],
     "startDate": [
      "2026-12-01T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+   "reference": "53132815TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-01T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+     "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Quantum Chips: Enabling Technologies"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA"
+    ],
+    "callTitle": [
+     "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA"
+    ],
+    "programmeDivision": [
+     "43120193",
+     "43108541",
+     "43108390"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-31T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Research and Innovation Actions"
+    ],
+    "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"117061\":[{\"action\":\"HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":4,\"minContribution\":1000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2026\":\"30000000\"},\"plannedOpeningDate\":\"2026-12-01\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-01T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-AIFSW-15",
+   "reference": "53135816TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-02T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-EUROHPC-2026-AIFSW-15",
+     "HORIZON-JU-EUROHPC-2026-AIFSW-15",
+     "High performance computing"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Development of the Artificial Intelligence Factories software stack"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-EUROHPC-2026-AIFSW-15"
+    ],
+    "callTitle": [
+     "Development of the Artificial Intelligence Factories software stack"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-EUROHPC-2026-AIFSW-15"
+    ],
+    "programmeDivision": [
+     "43108390",
+     "43108541",
+     "43120193"
+    ],
+    "crossCuttingPriorities": [
+     "AI",
+     "DigitalAgenda"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-06T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Research and Innovation Actions"
+    ],
+    "tags": [
+     "AI",
+     "HPC",
+     "Software stack"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"117121\":[{\"action\":\"HORIZON-JU-EUROHPC-2026-AIFSW-15 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2026\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-02\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-06\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-02T00:00:00.000+0000"
     ],
     "deadlineModel": [
      "single-stage"
@@ -62430,782 +61805,6 @@
    }
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-BUSINESS-01",
-   "reference": "50218290TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-NEB-2026-01-BUSINESS-01",
-     "HORIZON-NEB-2026-01",
-     "Accessibility",
-     "Construction, Civil engineering, Infraestructures",
-     "Environment, resources and sustainability",
-     "Homelessness",
-     "Involvement of vulnerable populations",
-     "Participatory/Participation",
-     "Social Inclusion",
-     "Social Sciences and Humanities",
-     "Social sciences, interdisciplinary",
-     "Social services",
-     "Sustainability",
-     "Sustainable development and climate action",
-     "Vulnerable users"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-NEB-2026-01"
-    ],
-    "callTitle": [
-     "Beautiful, inclusive and sustainable neighbourhoods for communities"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-NEB-2026-01-BUSINESS-01"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "tags": [
-     "New European Bauhaus"
-    ],
-    "startDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "title": [
-     "Structurally addressing homelessness through coordinated social infrastructure and services in neighbourhoods"
-    ],
-    "programmeDivision": [
-     "43108390",
-     "43108541",
-     "43108557",
-     "43118846",
-     "43118971",
-     "43120193",
-     "43120821",
-     "43121563"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "NEB",
-     "SSH",
-     "DigitalAgenda",
-     "SocietalEngagement",
-     "SocInnov"
-    ],
-    "typesOfAction": [
-     "HORIZON Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"113363\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":4000000,\"maxContribution\":4000000,\"budgetYearMap\":{\"2026\":\"12000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113362\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"10500000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113365\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2026\":\"9000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113364\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113367\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113366\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-02 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"7000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113369\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113368\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113370\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6300000,\"maxContribution\":6300000,\"budgetYearMap\":{\"2026\":\"12600000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-BUSINESS-02",
-   "reference": "50218200TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-NEB-2026-01-BUSINESS-02",
-     "HORIZON-NEB-2026-01",
-     "Environment, resources and sustainability",
-     "Financing / Investment Schemes",
-     "Participatory/Participation",
-     "Real estate",
-     "Social Inclusion",
-     "Societal impact",
-     "Sustainability",
-     "Sustainable development and climate action"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-NEB-2026-01"
-    ],
-    "callTitle": [
-     "Beautiful, inclusive and sustainable neighbourhoods for communities"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-NEB-2026-01-BUSINESS-02"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "title": [
-     "Understanding capital market dynamics for increased investment in New European Bauhaus projects in neighbourhoods"
-    ],
-    "programmeDivision": [
-     "43108390",
-     "43108541",
-     "43108557",
-     "43118846",
-     "43118971",
-     "43120193",
-     "43120821",
-     "43121563"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "NEB",
-     "DigitalAgenda",
-     "SocietalEngagement"
-    ],
-    "typesOfAction": [
-     "HORIZON  Research and Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"113363\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":4000000,\"maxContribution\":4000000,\"budgetYearMap\":{\"2026\":\"12000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113362\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"10500000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113365\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2026\":\"9000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113364\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113367\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113366\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-02 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"7000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113369\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113368\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113370\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6300000,\"maxContribution\":6300000,\"budgetYearMap\":{\"2026\":\"12600000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-BUSINESS-03",
-   "reference": "50218237TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-NEB-2026-01-BUSINESS-03",
-     "HORIZON-NEB-2026-01",
-     "Biodiversity conservation",
-     "Building",
-     "Building regulations and codes",
-     "Construction, Civil engineering, Infraestructures",
-     "Economic impact",
-     "Environment, resources and sustainability",
-     "Environmental Conservation",
-     "Local governance",
-     "Participatory/Participation",
-     "Renovation",
-     "Social Inclusion",
-     "Social Sciences and Humanities",
-     "Social sciences, interdisciplinary",
-     "Societal impact",
-     "Socio-ecological systems",
-     "Sustainability",
-     "Sustainable development and climate action"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-NEB-2026-01"
-    ],
-    "callTitle": [
-     "Beautiful, inclusive and sustainable neighbourhoods for communities"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-NEB-2026-01-BUSINESS-03"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "title": [
-     "Approaches to reuse vacant, obsolete or underutilised spaces"
-    ],
-    "programmeDivision": [
-     "43108390",
-     "43108541",
-     "43108557",
-     "43118846",
-     "43118971",
-     "43120193",
-     "43120821",
-     "43121563"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "NEB",
-     "SSH",
-     "DigitalAgenda",
-     "SocietalEngagement",
-     "SocInnov"
-    ],
-    "typesOfAction": [
-     "HORIZON  Research and Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"113363\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":4000000,\"maxContribution\":4000000,\"budgetYearMap\":{\"2026\":\"12000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113362\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"10500000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113365\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2026\":\"9000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113364\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113367\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113366\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-02 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"7000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113369\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113368\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113370\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6300000,\"maxContribution\":6300000,\"budgetYearMap\":{\"2026\":\"12600000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-PARTICIPATION-01",
-   "reference": "50217944TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-NEB-2026-01-PARTICIPATION-01",
-     "HORIZON-NEB-2026-01",
-     "Accessibility",
-     "Environment, resources and sustainability",
-     "Homelessness",
-     "Involvement of vulnerable populations",
-     "Participatory/Participation",
-     "Social Inclusion",
-     "Social Sciences and Humanities",
-     "Social sciences, interdisciplinary",
-     "Social services",
-     "Societal impact",
-     "Sustainability",
-     "Sustainable development and climate action",
-     "Vulnerable users"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-NEB-2026-01"
-    ],
-    "callTitle": [
-     "Beautiful, inclusive and sustainable neighbourhoods for communities"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-NEB-2026-01-PARTICIPATION-01"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "tags": [
-     "New European Bauhaus"
-    ],
-    "startDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "title": [
-     "Addressing homelessness through housing-led approaches aligned with the New European Bauhaus"
-    ],
-    "programmeDivision": [
-     "43108390",
-     "43108541",
-     "43108557",
-     "43118846",
-     "43118971",
-     "43120193",
-     "43120821",
-     "43121563"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "NEB",
-     "SSH",
-     "EoscAndFairData",
-     "DigitalAgenda",
-     "SocietalEngagement",
-     "SocInnov"
-    ],
-    "typesOfAction": [
-     "HORIZON Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"113363\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":4000000,\"maxContribution\":4000000,\"budgetYearMap\":{\"2026\":\"12000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113362\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"10500000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113365\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2026\":\"9000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113364\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113367\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113366\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-02 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"7000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113369\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113368\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113370\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6300000,\"maxContribution\":6300000,\"budgetYearMap\":{\"2026\":\"12600000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-PARTICIPATION-02",
-   "reference": "50217990TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-NEB-2026-01-PARTICIPATION-02",
-     "HORIZON-NEB-2026-01",
-     "Accessibility",
-     "Construction, Civil engineering, Infraestructures",
-     "Environment, resources and sustainability",
-     "Involvement of vulnerable populations",
-     "Participatory/Participation",
-     "Protection of public spaces",
-     "Social Inclusion",
-     "Social Sciences and Humanities",
-     "Social sciences, interdisciplinary",
-     "Societal impact",
-     "Spatial planning",
-     "Sustainability",
-     "Sustainable development and climate action",
-     "Vulnerable users",
-     "Wellbeing"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-NEB-2026-01"
-    ],
-    "callTitle": [
-     "Beautiful, inclusive and sustainable neighbourhoods for communities"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-NEB-2026-01-PARTICIPATION-02"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "tags": [
-     "New European Bauhaus"
-    ],
-    "startDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "title": [
-     "Innovative approaches for the spatial design of neighbourhoods"
-    ],
-    "programmeDivision": [
-     "43108390",
-     "43108541",
-     "43108557",
-     "43118846",
-     "43118971",
-     "43120193",
-     "43120821",
-     "43121563"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "NEB",
-     "SSH",
-     "EoscAndFairData",
-     "DigitalAgenda",
-     "SocietalEngagement",
-     "SocInnov"
-    ],
-    "typesOfAction": [
-     "HORIZON Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"113363\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":4000000,\"maxContribution\":4000000,\"budgetYearMap\":{\"2026\":\"12000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113362\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"10500000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113365\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2026\":\"9000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113364\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113367\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113366\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-02 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"7000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113369\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113368\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113370\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6300000,\"maxContribution\":6300000,\"budgetYearMap\":{\"2026\":\"12600000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-PARTICIPATION-03",
-   "reference": "50218038TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-NEB-2026-01-PARTICIPATION-03",
-     "HORIZON-NEB-2026-01",
-     "Accessibility",
-     "Construction, Civil engineering, Infraestructures",
-     "Environment, resources and sustainability",
-     "Intangible cultural heritage",
-     "Involvement of vulnerable populations",
-     "Participatory/Participation",
-     "Protection of public spaces",
-     "Social Inclusion",
-     "Social Sciences and Humanities",
-     "Social sciences, interdisciplinary",
-     "Societal impact",
-     "Spatial planning",
-     "Sustainability",
-     "Sustainable development and climate action",
-     "Tangible cultural heritage",
-     "Vulnerable users",
-     "Wellbeing"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-NEB-2026-01"
-    ],
-    "callTitle": [
-     "Beautiful, inclusive and sustainable neighbourhoods for communities"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-NEB-2026-01-PARTICIPATION-03"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "tags": [
-     "New European Bauhaus"
-    ],
-    "startDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "title": [
-     "Understanding inhabitant’s experiences of neighbourhoods to support their health and well-being"
-    ],
-    "programmeDivision": [
-     "43108390",
-     "43108541",
-     "43108557",
-     "43118846",
-     "43118971",
-     "43120193",
-     "43120821",
-     "43121563"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "NEB",
-     "SSH",
-     "DigitalAgenda",
-     "SocietalEngagement",
-     "SocInnov"
-    ],
-    "typesOfAction": [
-     "HORIZON  Research and Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"113363\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":4000000,\"maxContribution\":4000000,\"budgetYearMap\":{\"2026\":\"12000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113362\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"10500000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113365\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2026\":\"9000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113364\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113367\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113366\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-02 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"7000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113369\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113368\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113370\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6300000,\"maxContribution\":6300000,\"budgetYearMap\":{\"2026\":\"12600000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-REGEN-01",
-   "reference": "50218088TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-NEB-2026-01-REGEN-01",
-     "HORIZON-NEB-2026-01",
-     "Architectural design",
-     "Building design",
-     "Ecodesign, Life Cycle Analysis",
-     "Energy efficient buildings",
-     "Environment, resources and sustainability",
-     "Nature-based solutions",
-     "Participatory/Participation",
-     "Social Sciences and Humanities",
-     "Social sciences, interdisciplinary"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-NEB-2026-01"
-    ],
-    "callTitle": [
-     "Beautiful, inclusive and sustainable neighbourhoods for communities"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-NEB-2026-01-REGEN-01"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "title": [
-     "Sustainable, inclusive, affordable and beautiful solutions for thermal comfort in buildings"
-    ],
-    "programmeDivision": [
-     "43108390",
-     "43108541",
-     "43108557",
-     "43118846",
-     "43118971",
-     "43120193",
-     "43120821",
-     "43121563"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "NEB",
-     "DigitalAgenda"
-    ],
-    "typesOfAction": [
-     "HORIZON Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"113363\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":4000000,\"maxContribution\":4000000,\"budgetYearMap\":{\"2026\":\"12000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113362\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"10500000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113365\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2026\":\"9000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113364\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113367\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113366\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-02 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"7000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113369\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113368\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113370\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6300000,\"maxContribution\":6300000,\"budgetYearMap\":{\"2026\":\"12600000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-REGEN-02",
-   "reference": "50218126TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-NEB-2026-01-REGEN-02",
-     "HORIZON-NEB-2026-01",
-     "Circular economy",
-     "Environment, resources and sustainability",
-     "Participatory/Participation",
-     "Social Sciences and Humanities",
-     "Social sciences, interdisciplinary"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-NEB-2026-01"
-    ],
-    "callTitle": [
-     "Beautiful, inclusive and sustainable neighbourhoods for communities"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-NEB-2026-01-REGEN-02"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "title": [
-     "Advancing sustainable maintenance and repair measures for existing buildings"
-    ],
-    "programmeDivision": [
-     "43108390",
-     "43108541",
-     "43108557",
-     "43118846",
-     "43118971",
-     "43120193",
-     "43120821",
-     "43121563"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "NEB",
-     "DigitalAgenda",
-     "SocietalEngagement",
-     "SocInnov"
-    ],
-    "typesOfAction": [
-     "HORIZON Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"113363\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":4000000,\"maxContribution\":4000000,\"budgetYearMap\":{\"2026\":\"12000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113362\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"10500000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113365\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2026\":\"9000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113364\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113367\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113366\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-02 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"7000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113369\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113368\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113370\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6300000,\"maxContribution\":6300000,\"budgetYearMap\":{\"2026\":\"12600000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-REGEN-03",
-   "reference": "50218159TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-NEB-2026-01-REGEN-03",
-     "HORIZON-NEB-2026-01",
-     "Architectural design",
-     "Architecture and building",
-     "Biodiversity conservation",
-     "Building design",
-     "Environment, resources and sustainability",
-     "Participatory/Participation",
-     "Social Sciences and Humanities",
-     "Social sciences, interdisciplinary"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-NEB-2026-01"
-    ],
-    "callTitle": [
-     "Beautiful, inclusive and sustainable neighbourhoods for communities"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-NEB-2026-01-REGEN-03"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-05-05T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "title": [
-     "Innovative solutions for the sustainable and beautiful use of vertical space"
-    ],
-    "programmeDivision": [
-     "43108390",
-     "43108541",
-     "43108557",
-     "43118846",
-     "43118971",
-     "43120193",
-     "43120821",
-     "43121563"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "NEB",
-     "SSH",
-     "DigitalAgenda",
-     "SocietalEngagement",
-     "INCO",
-     "SocInnov"
-    ],
-    "typesOfAction": [
-     "HORIZON Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"113363\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":4000000,\"maxContribution\":4000000,\"budgetYearMap\":{\"2026\":\"12000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113362\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"10500000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113365\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2026\":\"9000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113364\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113367\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113366\":[{\"action\":\"HORIZON-NEB-2026-01-BUSINESS-02 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2026\":\"7000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113369\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-03 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":3,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"15000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113368\":[{\"action\":\"HORIZON-NEB-2026-01-REGEN-02 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2026\":\"10000000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}],\"113370\":[{\"action\":\"HORIZON-NEB-2026-01-PARTICIPATION-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6300000,\"maxContribution\":6300000,\"budgetYearMap\":{\"2026\":\"12600000\"},\"plannedOpeningDate\":\"2026-05-05\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-01\"]}]}}"
-    ]
-   }
-  },
-  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-BUSINESS-01",
    "reference": "50148390TOPICSen",
    "metadata": {
@@ -68772,7 +67371,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
