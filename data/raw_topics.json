@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T04:34:31Z",
+ "fetched_at": "2026-12-03T04:38:59Z",
  "source": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
  "query": {
   "bool": {
@@ -22,8 +22,8 @@
    ]
   }
  },
- "total_results": 1023,
- "topic_count": 1022,
+ "total_results": 1028,
+ "topic_count": 1027,
  "topics": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/CEF-E-2023-PCI-STUDIES.json",
@@ -1896,6 +1896,68 @@
    }
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2027-EUPPA",
+   "reference": "53159057TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-03T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "CREA-CULT-2027-EUPPA",
+     "CREA-CULT-2027-EUPPA",
+     "Performing arts"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "European Union Prize for Performing Arts"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "CREA-CULT-2027-EUPPA"
+    ],
+    "callTitle": [
+     "European Union Prize for Performing Arts"
+    ],
+    "frameworkProgramme": [
+     "43251814"
+    ],
+    "identifier": [
+     "CREA-CULT-2027-EUPPA"
+    ],
+    "programmeDivision": [],
+    "crossCuttingPriorities": [
+     "AI",
+     "DigitalAgenda"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-02T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "CREA Project Grants"
+    ],
+    "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117261\":[{\"action\":\"CREA-CULT-2027-EUPPA - CREA-PJG CREA Project Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-02\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-03T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2027-LIT",
    "reference": "51426107TOPICSen",
    "metadata": {
@@ -2258,6 +2320,74 @@
    }
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-CINNET",
+   "reference": "53528109TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-04-07T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "CREA-MEDIA-2027-CINNET",
+     "CREA-MEDIA-2027-CINNET",
+     "Cinema",
+     "Cinema exhibitors"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Networks of European Cinemas"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "CREA-MEDIA-2027-CINNET"
+    ],
+    "callTitle": [
+     "Networks of European Cinemas"
+    ],
+    "frameworkProgramme": [
+     "43251814"
+    ],
+    "identifier": [
+     "CREA-MEDIA-2027-CINNET"
+    ],
+    "programmeDivision": [
+     "43435165"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-07-08T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "CREA Project Grants"
+    ],
+    "tags": [
+     "Cinema Networks",
+     "European Films"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117641\":[{\"action\":\"CREA-MEDIA-2027-CINNET - CREA-PJG CREA Project Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-04-07\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-07-08\"]}]}}"
+    ],
+    "startDate": [
+     "2027-04-07T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-CODEV",
    "reference": "52503519TOPICSen",
    "metadata": {
@@ -2349,6 +2479,97 @@
    }
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-DEVMINISLATE",
+   "reference": "52519360TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-04-08T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "CREA-MEDIA-2027-DEVMINISLATE",
+     "CREA-MEDIA-2027-DEVMINISLATE",
+     "Animation",
+     "Audiovisual Production",
+     "Cinema",
+     "Creative Europe",
+     "Development of audiovisual works",
+     "Documentary",
+     "Feature film",
+     "Fiction",
+     "Film Production - Media",
+     "Immersive audiovisual projects",
+     "International co-production",
+     "Producers",
+     "Production of audiovisual content",
+     "Script Development / Consulting / Film Director - Media",
+     "Short films",
+     "TV series",
+     "Television",
+     "VOD",
+     "Virtual Reality",
+     "Web-series",
+     "film"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "European mini-slate development"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "CREA-MEDIA-2027-DEVMINISLATE"
+    ],
+    "callTitle": [
+     "European mini-slate development"
+    ],
+    "frameworkProgramme": [
+     "43251814"
+    ],
+    "identifier": [
+     "CREA-MEDIA-2027-DEVMINISLATE"
+    ],
+    "programmeDivision": [
+     "43435054"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-09-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "CREA Lump Sum Grants"
+    ],
+    "tags": [
+     "Animation",
+     "Documentary",
+     "European films",
+     "European mini-slate development",
+     "Fiction",
+     "TV series"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"115582\":[{\"action\":\"CREA-MEDIA-2027-DEVMINISLATE - CREA-LS CREA Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-04-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-09-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-04-08T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-DEVVGIM",
    "reference": "52519580TOPICSen",
    "metadata": {
@@ -2436,6 +2657,71 @@
    }
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-FEST",
+   "reference": "53046669TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-03T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "CREA-MEDIA-2027-FEST",
+     "CREA-MEDIA-2027-FEST",
+     "Festivals",
+     "Film Festivals"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "European Festivals"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "CREA-MEDIA-2027-FEST"
+    ],
+    "callTitle": [
+     "European Festivals"
+    ],
+    "frameworkProgramme": [
+     "43251814"
+    ],
+    "identifier": [
+     "CREA-MEDIA-2027-FEST"
+    ],
+    "programmeDivision": [
+     "43978353"
+    ],
+    "crossCuttingPriorities": [
+     "AI",
+     "DigitalAgenda"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-11T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "CREA Lump Sum Grants"
+    ],
+    "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116841\":[{\"action\":\"CREA-MEDIA-2027-FEST - CREA-LS CREA Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"11000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-03T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-FILMDIST",
    "reference": "52692782TOPICSen",
    "metadata": {
@@ -2476,8 +2762,8 @@
      "43435136"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -2505,7 +2791,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -2721,6 +3007,77 @@
     ],
     "startDate": [
      "2026-09-30T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-TRAINING",
+   "reference": "52544838TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-03T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "CREA-MEDIA-2027-TRAINING",
+     "CREA-MEDIA-2027-TRAINING",
+     "Creative Europe",
+     "Training",
+     "Training for audiovisual professionals"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Skills and Talent Development"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "CREA-MEDIA-2027-TRAINING"
+    ],
+    "callTitle": [
+     "Skills and Talent Development"
+    ],
+    "frameworkProgramme": [
+     "43251814"
+    ],
+    "identifier": [
+     "CREA-MEDIA-2027-TRAINING"
+    ],
+    "programmeDivision": [
+     "43435079"
+    ],
+    "crossCuttingPriorities": [
+     "AI",
+     "DigitalAgenda"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-11T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "CREA Lump Sum Grants"
+    ],
+    "tags": [
+     "audiovisual training",
+     "media",
+     "skills and talent",
+     "training"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"115641\":[{\"action\":\"CREA-MEDIA-2027-TRAINING - CREA-LS CREA Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"11000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-03T00:00:00.000+0000"
     ],
     "deadlineModel": [
      "single-stage"
@@ -8190,8 +8547,8 @@
      "49810732"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -8209,7 +8566,7 @@
      "Higher Education"
     ],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
     ],
     "startDate": [
      "2026-12-03T00:00:00.000+0000"
@@ -8218,7 +8575,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -8303,8 +8660,8 @@
      "49810682"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -8322,7 +8679,7 @@
      "Higher Education"
     ],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
     ],
     "startDate": [
      "2026-12-03T00:00:00.000+0000"
@@ -8331,7 +8688,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -8416,8 +8773,8 @@
      "49810722"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -8435,7 +8792,7 @@
      "Higher Education"
     ],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
     ],
     "startDate": [
      "2026-12-03T00:00:00.000+0000"
@@ -8444,7 +8801,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -8529,8 +8886,8 @@
      "49810727"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -8548,7 +8905,7 @@
      "Higher Education"
     ],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
     ],
     "startDate": [
      "2026-12-03T00:00:00.000+0000"
@@ -8557,7 +8914,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -8642,8 +8999,8 @@
      "49810687"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -8661,7 +9018,7 @@
      "Higher Education"
     ],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
     ],
     "startDate": [
      "2026-12-03T00:00:00.000+0000"
@@ -8670,7 +9027,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -8755,8 +9112,8 @@
      "49810692"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -8774,7 +9131,7 @@
      "Higher Education"
     ],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
     ],
     "startDate": [
      "2026-12-03T00:00:00.000+0000"
@@ -8783,7 +9140,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -8868,8 +9225,8 @@
      "49810697"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -8887,7 +9244,7 @@
      "Higher Education"
     ],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
     ],
     "startDate": [
      "2026-12-03T00:00:00.000+0000"
@@ -8896,7 +9253,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -8981,8 +9338,8 @@
      "49810702"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -9000,7 +9357,7 @@
      "Higher Education"
     ],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
     ],
     "startDate": [
      "2026-12-03T00:00:00.000+0000"
@@ -9009,7 +9366,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -9094,8 +9451,8 @@
      "49810707"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -9113,7 +9470,7 @@
      "Higher Education"
     ],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
     ],
     "startDate": [
      "2026-12-03T00:00:00.000+0000"
@@ -9122,7 +9479,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -9207,8 +9564,8 @@
      "49810712"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -9226,7 +9583,7 @@
      "Higher Education"
     ],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
     ],
     "startDate": [
      "2026-12-03T00:00:00.000+0000"
@@ -9235,7 +9592,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -9320,8 +9677,8 @@
      "49810717"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -9339,7 +9696,7 @@
      "Higher Education"
     ],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117201\":[{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-10 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-1 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-11 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-2 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-3 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-5a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-6 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-7a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-8a - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]},{\"action\":\"ERASMUS-EDU-2027-CBHE-REGION-9 - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"106050000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-09\"]}]}}"
     ],
     "startDate": [
      "2026-12-03T00:00:00.000+0000"
@@ -9348,7 +9705,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -9551,8 +9908,8 @@
      "43439877"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -9580,7 +9937,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -11840,7 +12197,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -12304,8 +12661,8 @@
      "43479919"
     ],
     "crossCuttingPriorities": [
-     "CHINA",
      "DigitalAgenda",
+     "CHINA",
      "AI"
     ],
     "programmePeriod": [
@@ -12338,7 +12695,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -14214,34 +14571,35 @@
      "HORIZON-BRIDGING-2027-03-04"
     ],
     "programmeDivision": [
+     "43121702",
+     "43121757",
      "43466217",
+     "43108394",
+     "43108514",
      "43108518",
      "43108526",
      "43108530",
      "43108534",
+     "43108541",
+     "43108557",
      "43108591",
      "43108608",
      "43108618",
      "43108628",
      "43108638",
+     "43120193",
      "43120203",
      "43120213",
      "43120231",
+     "43121563",
      "43121573",
      "43121588",
-     "43121757",
-     "43121702",
-     "43108514",
-     "43108394",
-     "43108557",
-     "43108541",
-     "43120193",
-     "43121563"
+     "43108390"
     ],
     "crossCuttingPriorities": [
+     "DigitalAgenda",
      "AI",
-     "EoscAndFairData",
-     "DigitalAgenda"
+     "EoscAndFairData"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -14398,15 +14756,15 @@
      "HORIZON-BRIDGING-2027-03-07"
     ],
     "programmeDivision": [
-     "43108514",
+     "43108390",
      "43108394",
-     "43108390"
+     "43108514"
     ],
     "crossCuttingPriorities": [
-     "AI",
      "INCO",
-     "DigitalAgenda",
-     "SSH"
+     "AI",
+     "SSH",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -35553,6 +35911,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Improvement of Adaptability, Flexibility and Efficiency of Existing Recycling Processes (BATT4EU Partnership)"
+    ],
     "type": [
      "1"
     ],
@@ -35568,25 +35929,6 @@
     "identifier": [
      "HORIZON-CL5-2027-02-D2-05"
     ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2027-03-31T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-12-03T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "title": [
-     "Improvement of Adaptability, Flexibility and Efficiency of Existing Recycling Processes (BATT4EU Partnership)"
-    ],
     "programmeDivision": [
      "43108390",
      "43108541",
@@ -35595,16 +35937,32 @@
      "43121088"
     ],
     "crossCuttingPriorities": [
-     "RePowerEU",
+     "AI",
      "PART-COPROGR",
      "DigitalAgenda",
-     "AI"
+     "RePowerEU"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-31T00:00:00.000+0000"
     ],
     "typesOfAction": [
      "HORIZON Innovation Actions"
     ],
+    "tags": [],
     "budgetOverview": [
      "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116001\":[{\"action\":\"HORIZON-CL5-2027-02-D3-33 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":380000,\"maxContribution\":380000,\"budgetYearMap\":{\"2027\":\"380000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112947\":[{\"action\":\"HORIZON-CL5-2027-02-D2-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":18900000,\"maxContribution\":18900000,\"budgetYearMap\":{\"2027\":\"37800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112946\":[{\"action\":\"HORIZON-CL5-2027-02-D3-10 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2027\":\"9000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112949\":[{\"action\":\"HORIZON-CL5-2027-02-D2-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":9400000,\"maxContribution\":9400000,\"budgetYearMap\":{\"2027\":\"18800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112948\":[{\"action\":\"HORIZON-CL5-2027-02-D3-30 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112951\":[{\"action\":\"HORIZON-CL5-2027-02-D3-09 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":43000000,\"maxContribution\":43000000,\"budgetYearMap\":{\"2027\":\"43000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112950\":[{\"action\":\"HORIZON-CL5-2027-02-D3-07 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112952\":[{\"action\":\"HORIZON-CL5-2027-02-D3-15 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"36000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112955\":[{\"action\":\"HORIZON-CL5-2027-02-D3-24 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112954\":[{\"action\":\"HORIZON-CL5-2027-02-D3-08 - HORIZON-COFUND HORIZON Programme Cofund Actions\",\"expectedGrants\":1,\"minContribution\":30000000,\"maxContribution\":30000000,\"budgetYearMap\":{\"2027\":\"30000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-03T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
     ]
    }
   },
@@ -35622,6 +35980,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Sustainable and Competitive Cell Production Techniques for Lithium-ion And Sodium-ion Batteries (BATT4EU Partnership)"
+    ],
     "type": [
      "1"
     ],
@@ -35637,25 +35998,6 @@
     "identifier": [
      "HORIZON-CL5-2027-02-D2-06"
     ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2027-03-31T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-12-03T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "title": [
-     "Sustainable and Competitive Cell Production Techniques for Lithium-ion And Sodium-ion Batteries (BATT4EU Partnership)"
-    ],
     "programmeDivision": [
      "43108390",
      "43108541",
@@ -35664,16 +36006,32 @@
      "43121088"
     ],
     "crossCuttingPriorities": [
-     "RePowerEU",
+     "AI",
      "PART-COPROGR",
      "DigitalAgenda",
-     "AI"
+     "RePowerEU"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-31T00:00:00.000+0000"
     ],
     "typesOfAction": [
      "HORIZON Innovation Actions"
     ],
+    "tags": [],
     "budgetOverview": [
      "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116001\":[{\"action\":\"HORIZON-CL5-2027-02-D3-33 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":380000,\"maxContribution\":380000,\"budgetYearMap\":{\"2027\":\"380000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112947\":[{\"action\":\"HORIZON-CL5-2027-02-D2-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":18900000,\"maxContribution\":18900000,\"budgetYearMap\":{\"2027\":\"37800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112946\":[{\"action\":\"HORIZON-CL5-2027-02-D3-10 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2027\":\"9000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112949\":[{\"action\":\"HORIZON-CL5-2027-02-D2-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":9400000,\"maxContribution\":9400000,\"budgetYearMap\":{\"2027\":\"18800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112948\":[{\"action\":\"HORIZON-CL5-2027-02-D3-30 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112951\":[{\"action\":\"HORIZON-CL5-2027-02-D3-09 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":43000000,\"maxContribution\":43000000,\"budgetYearMap\":{\"2027\":\"43000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112950\":[{\"action\":\"HORIZON-CL5-2027-02-D3-07 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112952\":[{\"action\":\"HORIZON-CL5-2027-02-D3-15 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"36000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112955\":[{\"action\":\"HORIZON-CL5-2027-02-D3-24 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112954\":[{\"action\":\"HORIZON-CL5-2027-02-D3-08 - HORIZON-COFUND HORIZON Programme Cofund Actions\",\"expectedGrants\":1,\"minContribution\":30000000,\"maxContribution\":30000000,\"budgetYearMap\":{\"2027\":\"30000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-03T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
     ]
    }
   },
@@ -35691,6 +36049,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Concentrated solar thermal systems for decarbonising industrial processes"
+    ],
     "type": [
      "1"
     ],
@@ -35706,25 +36067,6 @@
     "identifier": [
      "HORIZON-CL5-2027-02-D3-07"
     ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2027-03-31T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-12-03T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "title": [
-     "Concentrated solar thermal systems for decarbonising industrial processes"
-    ],
     "programmeDivision": [
      "43108390",
      "43108541",
@@ -35732,15 +36074,31 @@
      "43120835"
     ],
     "crossCuttingPriorities": [
-     "RePowerEU",
      "DigitalAgenda",
-     "AI"
+     "AI",
+     "RePowerEU"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-31T00:00:00.000+0000"
     ],
     "typesOfAction": [
      "HORIZON Innovation Actions"
     ],
+    "tags": [],
     "budgetOverview": [
      "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116001\":[{\"action\":\"HORIZON-CL5-2027-02-D3-33 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":380000,\"maxContribution\":380000,\"budgetYearMap\":{\"2027\":\"380000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112947\":[{\"action\":\"HORIZON-CL5-2027-02-D2-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":18900000,\"maxContribution\":18900000,\"budgetYearMap\":{\"2027\":\"37800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112946\":[{\"action\":\"HORIZON-CL5-2027-02-D3-10 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2027\":\"9000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112949\":[{\"action\":\"HORIZON-CL5-2027-02-D2-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":9400000,\"maxContribution\":9400000,\"budgetYearMap\":{\"2027\":\"18800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112948\":[{\"action\":\"HORIZON-CL5-2027-02-D3-30 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112951\":[{\"action\":\"HORIZON-CL5-2027-02-D3-09 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":43000000,\"maxContribution\":43000000,\"budgetYearMap\":{\"2027\":\"43000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112950\":[{\"action\":\"HORIZON-CL5-2027-02-D3-07 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112952\":[{\"action\":\"HORIZON-CL5-2027-02-D3-15 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"36000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112955\":[{\"action\":\"HORIZON-CL5-2027-02-D3-24 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112954\":[{\"action\":\"HORIZON-CL5-2027-02-D3-08 - HORIZON-COFUND HORIZON Programme Cofund Actions\",\"expectedGrants\":1,\"minContribution\":30000000,\"maxContribution\":30000000,\"budgetYearMap\":{\"2027\":\"30000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-03T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
     ]
    }
   },
@@ -35758,6 +36116,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Co-funding Strategic Energy Technology (SET) Plan renewable fuel value chains at EU, national, regional, and local level"
+    ],
     "type": [
      "1"
     ],
@@ -35773,25 +36134,6 @@
     "identifier": [
      "HORIZON-CL5-2027-02-D3-08"
     ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2027-03-31T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-12-03T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "title": [
-     "Co-funding Strategic Energy Technology (SET) Plan renewable fuel value chains at EU, national, regional, and local level"
-    ],
     "programmeDivision": [
      "43108390",
      "43108541",
@@ -35799,14 +36141,30 @@
      "43120835"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-31T00:00:00.000+0000"
     ],
     "typesOfAction": [
      "HORIZON Programme Cofund Actions"
     ],
+    "tags": [],
     "budgetOverview": [
      "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116001\":[{\"action\":\"HORIZON-CL5-2027-02-D3-33 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":380000,\"maxContribution\":380000,\"budgetYearMap\":{\"2027\":\"380000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112947\":[{\"action\":\"HORIZON-CL5-2027-02-D2-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":18900000,\"maxContribution\":18900000,\"budgetYearMap\":{\"2027\":\"37800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112946\":[{\"action\":\"HORIZON-CL5-2027-02-D3-10 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2027\":\"9000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112949\":[{\"action\":\"HORIZON-CL5-2027-02-D2-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":9400000,\"maxContribution\":9400000,\"budgetYearMap\":{\"2027\":\"18800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112948\":[{\"action\":\"HORIZON-CL5-2027-02-D3-30 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112951\":[{\"action\":\"HORIZON-CL5-2027-02-D3-09 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":43000000,\"maxContribution\":43000000,\"budgetYearMap\":{\"2027\":\"43000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112950\":[{\"action\":\"HORIZON-CL5-2027-02-D3-07 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112952\":[{\"action\":\"HORIZON-CL5-2027-02-D3-15 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"36000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112955\":[{\"action\":\"HORIZON-CL5-2027-02-D3-24 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112954\":[{\"action\":\"HORIZON-CL5-2027-02-D3-08 - HORIZON-COFUND HORIZON Programme Cofund Actions\",\"expectedGrants\":1,\"minContribution\":30000000,\"maxContribution\":30000000,\"budgetYearMap\":{\"2027\":\"30000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-03T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
     ]
    }
   },
@@ -35824,6 +36182,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Innovative technologies and solutions to improve wave and tidal energy systems"
+    ],
     "type": [
      "1"
     ],
@@ -35839,25 +36200,6 @@
     "identifier": [
      "HORIZON-CL5-2027-02-D3-09"
     ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2027-03-31T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-12-03T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "title": [
-     "Innovative technologies and solutions to improve wave and tidal energy systems"
-    ],
     "programmeDivision": [
      "43108390",
      "43108541",
@@ -35865,17 +36207,33 @@
      "43120835"
     ],
     "crossCuttingPriorities": [
-     "RePowerEU",
-     "OCEAN",
      "DigitalAgenda",
      "AI",
-     "INCO"
+     "OCEAN",
+     "INCO",
+     "RePowerEU"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-31T00:00:00.000+0000"
     ],
     "typesOfAction": [
      "HORIZON Innovation Actions"
     ],
+    "tags": [],
     "budgetOverview": [
      "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116001\":[{\"action\":\"HORIZON-CL5-2027-02-D3-33 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":380000,\"maxContribution\":380000,\"budgetYearMap\":{\"2027\":\"380000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112947\":[{\"action\":\"HORIZON-CL5-2027-02-D2-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":18900000,\"maxContribution\":18900000,\"budgetYearMap\":{\"2027\":\"37800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112946\":[{\"action\":\"HORIZON-CL5-2027-02-D3-10 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2027\":\"9000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112949\":[{\"action\":\"HORIZON-CL5-2027-02-D2-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":9400000,\"maxContribution\":9400000,\"budgetYearMap\":{\"2027\":\"18800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112948\":[{\"action\":\"HORIZON-CL5-2027-02-D3-30 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112951\":[{\"action\":\"HORIZON-CL5-2027-02-D3-09 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":43000000,\"maxContribution\":43000000,\"budgetYearMap\":{\"2027\":\"43000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112950\":[{\"action\":\"HORIZON-CL5-2027-02-D3-07 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112952\":[{\"action\":\"HORIZON-CL5-2027-02-D3-15 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"36000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112955\":[{\"action\":\"HORIZON-CL5-2027-02-D3-24 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112954\":[{\"action\":\"HORIZON-CL5-2027-02-D3-08 - HORIZON-COFUND HORIZON Programme Cofund Actions\",\"expectedGrants\":1,\"minContribution\":30000000,\"maxContribution\":30000000,\"budgetYearMap\":{\"2027\":\"30000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-03T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
     ]
    }
   },
@@ -35893,6 +36251,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Renewable Energy Valleys in Africa to increase energy security and energy access in Africa"
+    ],
     "type": [
      "1"
     ],
@@ -35908,25 +36269,6 @@
     "identifier": [
      "HORIZON-CL5-2027-02-D3-10"
     ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2027-03-31T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-12-03T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "title": [
-     "Renewable Energy Valleys in Africa to increase energy security and energy access in Africa"
-    ],
     "programmeDivision": [
      "43108390",
      "43108541",
@@ -35934,18 +36276,34 @@
      "43120835"
     ],
     "crossCuttingPriorities": [
-     "RePowerEU",
-     "Africa",
-     "DigitalAgenda",
-     "SocInnov",
+     "AI",
      "INCO",
-     "AI"
+     "SocInnov",
+     "DigitalAgenda",
+     "RePowerEU",
+     "Africa"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-31T00:00:00.000+0000"
     ],
     "typesOfAction": [
      "HORIZON Innovation Actions"
     ],
+    "tags": [],
     "budgetOverview": [
      "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116001\":[{\"action\":\"HORIZON-CL5-2027-02-D3-33 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":380000,\"maxContribution\":380000,\"budgetYearMap\":{\"2027\":\"380000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112947\":[{\"action\":\"HORIZON-CL5-2027-02-D2-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":18900000,\"maxContribution\":18900000,\"budgetYearMap\":{\"2027\":\"37800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112946\":[{\"action\":\"HORIZON-CL5-2027-02-D3-10 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2027\":\"9000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112949\":[{\"action\":\"HORIZON-CL5-2027-02-D2-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":9400000,\"maxContribution\":9400000,\"budgetYearMap\":{\"2027\":\"18800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112948\":[{\"action\":\"HORIZON-CL5-2027-02-D3-30 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112951\":[{\"action\":\"HORIZON-CL5-2027-02-D3-09 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":43000000,\"maxContribution\":43000000,\"budgetYearMap\":{\"2027\":\"43000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112950\":[{\"action\":\"HORIZON-CL5-2027-02-D3-07 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112952\":[{\"action\":\"HORIZON-CL5-2027-02-D3-15 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"36000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112955\":[{\"action\":\"HORIZON-CL5-2027-02-D3-24 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112954\":[{\"action\":\"HORIZON-CL5-2027-02-D3-08 - HORIZON-COFUND HORIZON Programme Cofund Actions\",\"expectedGrants\":1,\"minContribution\":30000000,\"maxContribution\":30000000,\"budgetYearMap\":{\"2027\":\"30000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-03T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
     ]
    }
   },
@@ -35963,6 +36321,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Production technologies for solar photovoltaics beyond the state-of-the-art (EUPI-PV Partnership)"
+    ],
     "type": [
      "1"
     ],
@@ -35978,25 +36339,6 @@
     "identifier": [
      "HORIZON-CL5-2027-02-D3-15"
     ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2027-03-31T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-12-03T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "title": [
-     "Production technologies for solar photovoltaics beyond the state-of-the-art (EUPI-PV Partnership)"
-    ],
     "programmeDivision": [
      "43108390",
      "43108541",
@@ -36004,16 +36346,32 @@
      "43120835"
     ],
     "crossCuttingPriorities": [
-     "RePowerEU",
-     "PART-COPROGR",
      "DigitalAgenda",
-     "AI"
+     "PART-COPROGR",
+     "AI",
+     "RePowerEU"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-31T00:00:00.000+0000"
     ],
     "typesOfAction": [
      "HORIZON Innovation Actions"
     ],
+    "tags": [],
     "budgetOverview": [
      "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116001\":[{\"action\":\"HORIZON-CL5-2027-02-D3-33 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":380000,\"maxContribution\":380000,\"budgetYearMap\":{\"2027\":\"380000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112947\":[{\"action\":\"HORIZON-CL5-2027-02-D2-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":18900000,\"maxContribution\":18900000,\"budgetYearMap\":{\"2027\":\"37800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112946\":[{\"action\":\"HORIZON-CL5-2027-02-D3-10 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2027\":\"9000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112949\":[{\"action\":\"HORIZON-CL5-2027-02-D2-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":9400000,\"maxContribution\":9400000,\"budgetYearMap\":{\"2027\":\"18800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112948\":[{\"action\":\"HORIZON-CL5-2027-02-D3-30 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112951\":[{\"action\":\"HORIZON-CL5-2027-02-D3-09 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":43000000,\"maxContribution\":43000000,\"budgetYearMap\":{\"2027\":\"43000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112950\":[{\"action\":\"HORIZON-CL5-2027-02-D3-07 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112952\":[{\"action\":\"HORIZON-CL5-2027-02-D3-15 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"36000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112955\":[{\"action\":\"HORIZON-CL5-2027-02-D3-24 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112954\":[{\"action\":\"HORIZON-CL5-2027-02-D3-08 - HORIZON-COFUND HORIZON Programme Cofund Actions\",\"expectedGrants\":1,\"minContribution\":30000000,\"maxContribution\":30000000,\"budgetYearMap\":{\"2027\":\"30000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-03T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
     ]
    }
   },
@@ -36031,6 +36389,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Large scale operational validation and upscaling of state-of-the-art (Generative) AI tools and models powering a next generation digital energy system"
+    ],
     "type": [
      "1"
     ],
@@ -36046,25 +36407,6 @@
     "identifier": [
      "HORIZON-CL5-2027-02-D3-24"
     ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2027-03-31T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-12-03T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "title": [
-     "Large scale operational validation and upscaling of state-of-the-art (Generative) AI tools and models powering a next generation digital energy system"
-    ],
     "programmeDivision": [
      "43108390",
      "43108541",
@@ -36072,15 +36414,31 @@
      "43121058"
     ],
     "crossCuttingPriorities": [
-     "RePowerEU",
+     "DigitalAgenda",
      "AI",
-     "DigitalAgenda"
+     "RePowerEU"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-31T00:00:00.000+0000"
     ],
     "typesOfAction": [
      "HORIZON Innovation Actions"
     ],
+    "tags": [],
     "budgetOverview": [
      "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116001\":[{\"action\":\"HORIZON-CL5-2027-02-D3-33 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":380000,\"maxContribution\":380000,\"budgetYearMap\":{\"2027\":\"380000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112947\":[{\"action\":\"HORIZON-CL5-2027-02-D2-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":18900000,\"maxContribution\":18900000,\"budgetYearMap\":{\"2027\":\"37800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112946\":[{\"action\":\"HORIZON-CL5-2027-02-D3-10 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2027\":\"9000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112949\":[{\"action\":\"HORIZON-CL5-2027-02-D2-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":9400000,\"maxContribution\":9400000,\"budgetYearMap\":{\"2027\":\"18800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112948\":[{\"action\":\"HORIZON-CL5-2027-02-D3-30 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112951\":[{\"action\":\"HORIZON-CL5-2027-02-D3-09 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":43000000,\"maxContribution\":43000000,\"budgetYearMap\":{\"2027\":\"43000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112950\":[{\"action\":\"HORIZON-CL5-2027-02-D3-07 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112952\":[{\"action\":\"HORIZON-CL5-2027-02-D3-15 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"36000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112955\":[{\"action\":\"HORIZON-CL5-2027-02-D3-24 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112954\":[{\"action\":\"HORIZON-CL5-2027-02-D3-08 - HORIZON-COFUND HORIZON Programme Cofund Actions\",\"expectedGrants\":1,\"minContribution\":30000000,\"maxContribution\":30000000,\"budgetYearMap\":{\"2027\":\"30000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-03T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
     ]
    }
   },
@@ -36098,6 +36456,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Advancements in Direct Air Capture"
+    ],
     "type": [
      "1"
     ],
@@ -36113,25 +36474,6 @@
     "identifier": [
      "HORIZON-CL5-2027-02-D3-30"
     ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2027-03-31T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-12-03T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "title": [
-     "Advancements in Direct Air Capture"
-    ],
     "programmeDivision": [
      "43108390",
      "43108541",
@@ -36139,16 +36481,32 @@
      "43120835"
     ],
     "crossCuttingPriorities": [
-     "RePowerEU",
-     "DigitalAgenda",
+     "AI",
      "INCO",
-     "AI"
+     "DigitalAgenda",
+     "RePowerEU"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-31T00:00:00.000+0000"
     ],
     "typesOfAction": [
      "HORIZON Innovation Actions"
     ],
+    "tags": [],
     "budgetOverview": [
      "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116001\":[{\"action\":\"HORIZON-CL5-2027-02-D3-33 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":380000,\"maxContribution\":380000,\"budgetYearMap\":{\"2027\":\"380000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112947\":[{\"action\":\"HORIZON-CL5-2027-02-D2-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":18900000,\"maxContribution\":18900000,\"budgetYearMap\":{\"2027\":\"37800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112946\":[{\"action\":\"HORIZON-CL5-2027-02-D3-10 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":4500000,\"maxContribution\":4500000,\"budgetYearMap\":{\"2027\":\"9000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112949\":[{\"action\":\"HORIZON-CL5-2027-02-D2-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":9400000,\"maxContribution\":9400000,\"budgetYearMap\":{\"2027\":\"18800000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112948\":[{\"action\":\"HORIZON-CL5-2027-02-D3-30 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112951\":[{\"action\":\"HORIZON-CL5-2027-02-D3-09 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":43000000,\"maxContribution\":43000000,\"budgetYearMap\":{\"2027\":\"43000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112950\":[{\"action\":\"HORIZON-CL5-2027-02-D3-07 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112952\":[{\"action\":\"HORIZON-CL5-2027-02-D3-15 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"36000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112955\":[{\"action\":\"HORIZON-CL5-2027-02-D3-24 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}],\"112954\":[{\"action\":\"HORIZON-CL5-2027-02-D3-08 - HORIZON-COFUND HORIZON Programme Cofund Actions\",\"expectedGrants\":1,\"minContribution\":30000000,\"maxContribution\":30000000,\"budgetYearMap\":{\"2027\":\"30000000\"},\"plannedOpeningDate\":\"2026-12-03\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-31\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-03T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
     ]
    }
   },
@@ -36191,8 +36549,8 @@
      "43120835"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -36214,7 +36572,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
