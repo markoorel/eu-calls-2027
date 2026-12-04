@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T04:38:59Z",
+ "fetched_at": "2026-12-04T03:48:46Z",
  "source": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
  "query": {
   "bool": {
@@ -13769,14 +13769,14 @@
      "2021 - 2027"
     ],
     "deadlineDate": [
-     "2026-12-08T00:00:00.000+0000"
+     "2026-12-09T00:00:00.000+0000"
     ],
     "typesOfAction": [
      "EUBA Type of Action"
     ],
     "tags": [],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"115842\":[{\"action\":\"EUBA-EFSA-2026-PLANTS-02 - EUBA EUBA Type of Action\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"500000\"},\"plannedOpeningDate\":\"2026-10-06\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-08\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"115842\":[{\"action\":\"EUBA-EFSA-2026-PLANTS-02 - EUBA EUBA Type of Action\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"500000\"},\"plannedOpeningDate\":\"2026-10-06\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-09\"]}]}}"
     ],
     "startDate": [
      "2026-10-06T00:00:00.000+0000"
