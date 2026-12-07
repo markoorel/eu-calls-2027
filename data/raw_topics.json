@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T10:29:36Z",
+ "fetched_at": "2026-12-07T11:41:23Z",
  "source": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
  "query": {
   "bool": {
@@ -22,8 +22,8 @@
    ]
   }
  },
- "total_results": 1028,
- "topic_count": 1027,
+ "total_results": 1039,
+ "topic_count": 1038,
  "topics": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/CEF-E-2023-PCI-STUDIES.json",
@@ -10256,8 +10256,8 @@
      "43431401"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -65311,6 +65311,708 @@
     ],
     "deadlineModel": [
      "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBO-GENERAL",
+   "reference": "53086796TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "INNOVFUND-2026-AUC-H2-RFNBO-GENERAL",
+     "INNOVFUND-2026-AUC-H2",
+     "Hydrogen"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Fixed Premium Auction for RFNBO hydrogen production"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "INNOVFUND-2026-AUC-H2"
+    ],
+    "callTitle": [
+     "Innovation Fund 2026 Auction - Hydrogen"
+    ],
+    "frameworkProgramme": [
+     "43089234"
+    ],
+    "identifier": [
+     "INNOVFUND-2026-AUC-H2-RFNBO-GENERAL"
+    ],
+    "programmeDivision": [
+     "43089240"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-02-18T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "INNOVFUND Fixed Premium Auction Unit Grants"
+    ],
+    "tags": [
+     "Auction",
+     "Competitive Bidding",
+     "RFNBO",
+     "RFNBO Hydrogen",
+     "Renewable Fuel of Non-Biological Origin",
+     "Renewable Hydrogen"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116882\":[{\"action\":\"INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL - INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"500000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-18\"]},{\"action\":\"INNOVFUND-2026-AUC-H2-RFNBO-GENERAL - INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"500000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-18\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL",
+   "reference": "53086801TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL",
+     "INNOVFUND-2026-AUC-H2",
+     "Hydrogen"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Fixed Premium Auction for RFNBO and/or electrolytic low-carbon hydrogen production"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "INNOVFUND-2026-AUC-H2"
+    ],
+    "callTitle": [
+     "Innovation Fund 2026 Auction - Hydrogen"
+    ],
+    "frameworkProgramme": [
+     "43089234"
+    ],
+    "identifier": [
+     "INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL"
+    ],
+    "programmeDivision": [
+     "43089240"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-02-18T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "INNOVFUND Fixed Premium Auction Unit Grants"
+    ],
+    "tags": [
+     "Auction",
+     "Competitive Bidding",
+     "Electrolytic Low Carbon Hydrogen",
+     "Low Carbon Hydrogen",
+     "RFNBO",
+     "RFNBO Hydrogen",
+     "Renewable Fuel of Non-Biological Origin",
+     "Renewable Hydrogen"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116882\":[{\"action\":\"INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL - INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"500000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-18\"]},{\"action\":\"INNOVFUND-2026-AUC-H2-RFNBO-GENERAL - INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"500000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-18\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-HIGHTEMP",
+   "reference": "53086871TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "INNOVFUND-2026-AUC-HEAT-HIGHTEMP",
+     "INNOVFUND-2026-AUC-HEAT"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Fixed Premium Auction for Industrial Process Heat Decarbonisation - High Temperature Heat - Above 3 MW"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "INNOVFUND-2026-AUC-HEAT"
+    ],
+    "callTitle": [
+     "Innovation Fund 2026 Auction - Heat"
+    ],
+    "frameworkProgramme": [
+     "43089234"
+    ],
+    "identifier": [
+     "INNOVFUND-2026-AUC-HEAT-HIGHTEMP"
+    ],
+    "programmeDivision": [
+     "43089234"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-02-18T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "INNOVFUND Fixed Premium Auction Unit Grants"
+    ],
+    "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116885\":[{\"action\":\"INNOVFUND-2026-AUC-HEAT-HIGHTEMP - INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"1000000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-18\"]},{\"action\":\"INNOVFUND-2026-AUC-HEAT-MEDTEMP - INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"1000000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-18\"]},{\"action\":\"INNOVFUND-2026-AUC-HEAT-LOWTEMP - INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"1000000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-18\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-LOWTEMP",
+   "reference": "53086876TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "INNOVFUND-2026-AUC-HEAT-LOWTEMP",
+     "INNOVFUND-2026-AUC-HEAT"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Low Temperature Heat - Above 5 MW"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "INNOVFUND-2026-AUC-HEAT"
+    ],
+    "callTitle": [
+     "Innovation Fund 2026 Auction - Heat"
+    ],
+    "frameworkProgramme": [
+     "43089234"
+    ],
+    "identifier": [
+     "INNOVFUND-2026-AUC-HEAT-LOWTEMP"
+    ],
+    "programmeDivision": [
+     "43089234"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-02-18T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "INNOVFUND Fixed Premium Auction Unit Grants"
+    ],
+    "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116885\":[{\"action\":\"INNOVFUND-2026-AUC-HEAT-HIGHTEMP - INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"1000000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-18\"]},{\"action\":\"INNOVFUND-2026-AUC-HEAT-MEDTEMP - INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"1000000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-18\"]},{\"action\":\"INNOVFUND-2026-AUC-HEAT-LOWTEMP - INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"1000000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-18\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-MEDTEMP",
+   "reference": "53086881TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "INNOVFUND-2026-AUC-HEAT-MEDTEMP",
+     "INNOVFUND-2026-AUC-HEAT"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Medium Temperature Heat - Above 3 MW"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "INNOVFUND-2026-AUC-HEAT"
+    ],
+    "callTitle": [
+     "Innovation Fund 2026 Auction - Heat"
+    ],
+    "frameworkProgramme": [
+     "43089234"
+    ],
+    "identifier": [
+     "INNOVFUND-2026-AUC-HEAT-MEDTEMP"
+    ],
+    "programmeDivision": [
+     "43089234"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-02-18T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "INNOVFUND Fixed Premium Auction Unit Grants"
+    ],
+    "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116885\":[{\"action\":\"INNOVFUND-2026-AUC-HEAT-HIGHTEMP - INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"1000000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-18\"]},{\"action\":\"INNOVFUND-2026-AUC-HEAT-MEDTEMP - INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"1000000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-18\"]},{\"action\":\"INNOVFUND-2026-AUC-HEAT-LOWTEMP - INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"1000000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-18\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-MAR",
+   "reference": "53086780TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "INNOVFUND-2026-MAR",
+     "INNOVFUND-2026-MAR"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Innovation Fund 2026 – Maritime"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "INNOVFUND-2026-MAR"
+    ],
+    "callTitle": [
+     "Innovation Fund 2026 – Maritime"
+    ],
+    "frameworkProgramme": [
+     "43089234"
+    ],
+    "identifier": [
+     "INNOVFUND-2026-MAR"
+    ],
+    "programmeDivision": [
+     "43089240"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-22T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "INNOVFUND Lump Sum Grants"
+    ],
+    "tags": [
+     "STEP-Cleantech"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116881\":[{\"action\":\"INNOVFUND-2026-MAR - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"200000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-CTM-CRM",
+   "reference": "53086834TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "INNOVFUND-2026-NZT-CTM-CRM",
+     "INNOVFUND-2026-NZT"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Innovation Fund 2026 Net Zero Technologies - Clean-tech manufacturing and CRM supply security"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "INNOVFUND-2026-NZT"
+    ],
+    "callTitle": [
+     "Innovation Fund 2026 Net Zero Technologies"
+    ],
+    "frameworkProgramme": [
+     "43089234"
+    ],
+    "identifier": [
+     "INNOVFUND-2026-NZT-CTM-CRM"
+    ],
+    "programmeDivision": [
+     "43089234"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-22T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "INNOVFUND Lump Sum Grants"
+    ],
+    "tags": [
+     "STEP-Cleantech"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116884\":[{\"action\":\"INNOVFUND-2026-NZT-GENERAL-LSP - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"3300000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]},{\"action\":\"INNOVFUND-2026-NZT-PILOTS - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"3300000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]},{\"action\":\"INNOVFUND-2026-NZT-GENERAL-SMSP - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"3300000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]},{\"action\":\"INNOVFUND-2026-NZT-CTM-CRM - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"3300000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-LSP",
+   "reference": "53086840TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "INNOVFUND-2026-NZT-GENERAL-LSP",
+     "INNOVFUND-2026-NZT"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Large-Scale Projects"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "INNOVFUND-2026-NZT"
+    ],
+    "callTitle": [
+     "Innovation Fund 2026 Net Zero Technologies"
+    ],
+    "frameworkProgramme": [
+     "43089234"
+    ],
+    "identifier": [
+     "INNOVFUND-2026-NZT-GENERAL-LSP"
+    ],
+    "programmeDivision": [
+     "43089240"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-22T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "INNOVFUND Lump Sum Grants"
+    ],
+    "tags": [
+     "STEP-Cleantech"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116884\":[{\"action\":\"INNOVFUND-2026-NZT-GENERAL-LSP - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"3300000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]},{\"action\":\"INNOVFUND-2026-NZT-PILOTS - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"3300000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]},{\"action\":\"INNOVFUND-2026-NZT-GENERAL-SMSP - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"3300000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]},{\"action\":\"INNOVFUND-2026-NZT-CTM-CRM - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"3300000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-SMSP",
+   "reference": "53086846TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "INNOVFUND-2026-NZT-GENERAL-SMSP",
+     "INNOVFUND-2026-NZT"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Small and Medium-Scale Projects"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "INNOVFUND-2026-NZT"
+    ],
+    "callTitle": [
+     "Innovation Fund 2026 Net Zero Technologies"
+    ],
+    "frameworkProgramme": [
+     "43089234"
+    ],
+    "identifier": [
+     "INNOVFUND-2026-NZT-GENERAL-SMSP"
+    ],
+    "programmeDivision": [
+     "43089234"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-22T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "INNOVFUND Lump Sum Grants"
+    ],
+    "tags": [
+     "STEP-Cleantech"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116884\":[{\"action\":\"INNOVFUND-2026-NZT-GENERAL-LSP - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"3300000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]},{\"action\":\"INNOVFUND-2026-NZT-PILOTS - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"3300000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]},{\"action\":\"INNOVFUND-2026-NZT-GENERAL-SMSP - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"3300000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]},{\"action\":\"INNOVFUND-2026-NZT-CTM-CRM - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"3300000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-PILOTS",
+   "reference": "53086852TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "INNOVFUND-2026-NZT-PILOTS",
+     "INNOVFUND-2026-NZT"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Innovation Fund 2026 Net Zero Technologies - Pilot projects"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "INNOVFUND-2026-NZT"
+    ],
+    "callTitle": [
+     "Innovation Fund 2026 Net Zero Technologies"
+    ],
+    "frameworkProgramme": [
+     "43089234"
+    ],
+    "identifier": [
+     "INNOVFUND-2026-NZT-PILOTS"
+    ],
+    "programmeDivision": [
+     "43089234"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-22T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "INNOVFUND Lump Sum Grants"
+    ],
+    "tags": [
+     "STEP-Cleantech"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116884\":[{\"action\":\"INNOVFUND-2026-NZT-GENERAL-LSP - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"3300000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]},{\"action\":\"INNOVFUND-2026-NZT-PILOTS - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"3300000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]},{\"action\":\"INNOVFUND-2026-NZT-GENERAL-SMSP - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"3300000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]},{\"action\":\"INNOVFUND-2026-NZT-CTM-CRM - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"3300000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-22\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-SME",
+   "reference": "53086817TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "INNOVFUND-2026-SME",
+     "INNOVFUND-2026-SME"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Innovation Fund 2026 – SME"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "INNOVFUND-2026-SME"
+    ],
+    "callTitle": [
+     "Innovation Fund 2026 – SME"
+    ],
+    "frameworkProgramme": [
+     "43089234"
+    ],
+    "identifier": [
+     "INNOVFUND-2026-SME"
+    ],
+    "programmeDivision": [
+     "43089240"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-23T00:00:00.000+0000",
+     "2027-09-23T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "INNOVFUND Lump Sum Grants"
+    ],
+    "tags": [
+     "STEP-Cleantech"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116883\":[{\"action\":\"INNOVFUND-2026-SME - InnovFund-LS INNOVFUND Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"200000000\"},\"plannedOpeningDate\":\"2026-12-04\",\"deadlineModel\":\"multiple cut-off\",\"deadlineDates\":[\"2027-03-23\",\"2027-09-23\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "multiple cut-off"
     ],
     "status": [
      "31094502"
