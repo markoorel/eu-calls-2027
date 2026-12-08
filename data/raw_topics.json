@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T11:41:23Z",
+ "fetched_at": "2026-12-08T13:21:21Z",
  "source": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
  "query": {
   "bool": {
@@ -10256,8 +10256,8 @@
      "43431401"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -11512,8 +11512,8 @@
      "43441786"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -13769,14 +13769,14 @@
      "2021 - 2027"
     ],
     "deadlineDate": [
-     "2026-12-09T00:00:00.000+0000"
+     "2026-12-22T00:00:00.000+0000"
     ],
     "typesOfAction": [
      "EUBA Type of Action"
     ],
     "tags": [],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"115842\":[{\"action\":\"EUBA-EFSA-2026-PLANTS-02 - EUBA EUBA Type of Action\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"500000\"},\"plannedOpeningDate\":\"2026-10-06\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-09\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"115842\":[{\"action\":\"EUBA-EFSA-2026-PLANTS-02 - EUBA EUBA Type of Action\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"500000\"},\"plannedOpeningDate\":\"2026-10-06\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-22\"]}]}}"
     ],
     "startDate": [
      "2026-10-06T00:00:00.000+0000"
@@ -60927,6 +60927,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "MSCA COFUND 2027"
+    ],
     "type": [
      "1"
     ],
@@ -60942,13 +60945,26 @@
     "identifier": [
      "HORIZON-MSCA-2027-COFUND-01-01"
     ],
+    "programmeDivision": [
+     "43108506",
+     "43108473",
+     "43108394",
+     "43108390"
+    ],
+    "crossCuttingPriorities": [],
     "programmePeriod": [
      "2021 - 2027"
     ],
     "deadlineDate": [
      "2027-04-06T00:00:00.000+0000"
     ],
+    "typesOfAction": [
+     "HORIZON TMA MSCA Cofund Doctoral programme"
+    ],
     "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112956\":[{\"action\":\"HORIZON-MSCA-2027-COFUND-01-01 - HORIZON-TMA-MSCA-Cofund-D HORIZON TMA MSCA Cofund Doctoral programme\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"51320085\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-06\"]}]}}"
+    ],
     "startDate": [
      "2026-12-08T00:00:00.000+0000"
     ],
@@ -60957,22 +60973,6 @@
     ],
     "status": [
      "31094501"
-    ],
-    "title": [
-     "MSCA COFUND 2027"
-    ],
-    "programmeDivision": [
-     "43108506",
-     "43108473",
-     "43108394",
-     "43108390"
-    ],
-    "crossCuttingPriorities": [],
-    "typesOfAction": [
-     "HORIZON TMA MSCA Cofund Doctoral programme"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112956\":[{\"action\":\"HORIZON-MSCA-2027-COFUND-01-01 - HORIZON-TMA-MSCA-Cofund-D HORIZON TMA MSCA Cofund Doctoral programme\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"51320085\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-06\"]}]}}"
     ]
    }
   },
@@ -64714,6 +64714,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Pillar I: Facilitating development of institutional open access policies through the retention of intellectual property rights"
+    ],
     "type": [
      "1"
     ],
@@ -64729,25 +64732,6 @@
     "identifier": [
      "HORIZON-WIDERA-2027-05-ERA-01"
     ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2027-03-11T00:00:00.000+0000"
-    ],
-    "tags": [],
-    "startDate": [
-     "2026-12-08T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "title": [
-     "Pillar I: Facilitating development of institutional open access policies through the retention of intellectual property rights"
-    ],
     "programmeDivision": [
      "43121702",
      "43121757",
@@ -64755,14 +64739,30 @@
     ],
     "crossCuttingPriorities": [
      "EoscAndFairData",
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-11T00:00:00.000+0000"
     ],
     "typesOfAction": [
      "HORIZON Coordination and Support Actions"
     ],
+    "tags": [],
     "budgetOverview": [
      "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112961\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-05 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":3000000,\"maxContribution\":3000000,\"budgetYearMap\":{\"2027\":\"3000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112960\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-02 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":15,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"29000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112962\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-04 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":2,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112959\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-01 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112958\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-03 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"6000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-08T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
     ]
    }
   },
@@ -64780,6 +64780,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Pillar II: Talent ecosystems for attractive early research careers"
+    ],
     "type": [
      "1"
     ],
@@ -64795,13 +64798,28 @@
     "identifier": [
      "HORIZON-WIDERA-2027-05-ERA-02"
     ],
+    "programmeDivision": [
+     "43121702",
+     "43121757",
+     "43108390"
+    ],
+    "crossCuttingPriorities": [
+     "AI",
+     "DigitalAgenda"
+    ],
     "programmePeriod": [
      "2021 - 2027"
     ],
     "deadlineDate": [
      "2027-03-11T00:00:00.000+0000"
     ],
+    "typesOfAction": [
+     "HORIZON Coordination and Support Actions"
+    ],
     "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112961\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-05 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":3000000,\"maxContribution\":3000000,\"budgetYearMap\":{\"2027\":\"3000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112960\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-02 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":15,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"29000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112962\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-04 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":2,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112959\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-01 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112958\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-03 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"6000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}]}}"
+    ],
     "startDate": [
      "2026-12-08T00:00:00.000+0000"
     ],
@@ -64809,25 +64827,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
-    ],
-    "title": [
-     "Pillar II: Talent ecosystems for attractive early research careers"
-    ],
-    "programmeDivision": [
-     "43121702",
-     "43121757",
-     "43108390"
-    ],
-    "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
-    ],
-    "typesOfAction": [
-     "HORIZON Coordination and Support Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112961\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-05 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":3000000,\"maxContribution\":3000000,\"budgetYearMap\":{\"2027\":\"3000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112960\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-02 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":15,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"29000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112962\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-04 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":2,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112959\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-01 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112958\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-03 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"6000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}]}}"
+     "31094502"
     ]
    }
   },
@@ -64845,6 +64845,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Pillar III: Science comes to town 2029"
+    ],
     "type": [
      "1"
     ],
@@ -64860,13 +64863,28 @@
     "identifier": [
      "HORIZON-WIDERA-2027-05-ERA-03"
     ],
+    "programmeDivision": [
+     "43121702",
+     "43121757",
+     "43108390"
+    ],
+    "crossCuttingPriorities": [
+     "AI",
+     "DigitalAgenda"
+    ],
     "programmePeriod": [
      "2021 - 2027"
     ],
     "deadlineDate": [
      "2027-03-11T00:00:00.000+0000"
     ],
+    "typesOfAction": [
+     "HORIZON Coordination and Support Actions"
+    ],
     "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112961\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-05 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":3000000,\"maxContribution\":3000000,\"budgetYearMap\":{\"2027\":\"3000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112960\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-02 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":15,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"29000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112962\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-04 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":2,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112959\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-01 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112958\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-03 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"6000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}]}}"
+    ],
     "startDate": [
      "2026-12-08T00:00:00.000+0000"
     ],
@@ -64874,25 +64892,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
-    ],
-    "title": [
-     "Pillar III: Science comes to town 2029"
-    ],
-    "programmeDivision": [
-     "43121702",
-     "43121757",
-     "43108390"
-    ],
-    "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
-    ],
-    "typesOfAction": [
-     "HORIZON Coordination and Support Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112961\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-05 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":3000000,\"maxContribution\":3000000,\"budgetYearMap\":{\"2027\":\"3000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112960\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-02 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":15,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"29000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112962\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-04 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":2,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112959\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-01 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112958\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-03 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"6000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}]}}"
+     "31094502"
     ]
    }
   },
@@ -64910,6 +64910,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Pillar III: Promoting public engagement in R&I and scientific literacy"
+    ],
     "type": [
      "1"
     ],
@@ -64925,13 +64928,28 @@
     "identifier": [
      "HORIZON-WIDERA-2027-05-ERA-04"
     ],
+    "programmeDivision": [
+     "43121702",
+     "43121757",
+     "43108390"
+    ],
+    "crossCuttingPriorities": [
+     "AI",
+     "DigitalAgenda"
+    ],
     "programmePeriod": [
      "2021 - 2027"
     ],
     "deadlineDate": [
      "2027-03-11T00:00:00.000+0000"
     ],
+    "typesOfAction": [
+     "HORIZON Coordination and Support Actions"
+    ],
     "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112961\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-05 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":3000000,\"maxContribution\":3000000,\"budgetYearMap\":{\"2027\":\"3000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112960\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-02 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":15,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"29000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112962\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-04 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":2,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112959\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-01 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112958\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-03 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"6000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}]}}"
+    ],
     "startDate": [
      "2026-12-08T00:00:00.000+0000"
     ],
@@ -64939,25 +64957,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
-    ],
-    "title": [
-     "Pillar III: Promoting public engagement in R&I and scientific literacy"
-    ],
-    "programmeDivision": [
-     "43121702",
-     "43121757",
-     "43108390"
-    ],
-    "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
-    ],
-    "typesOfAction": [
-     "HORIZON Coordination and Support Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112961\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-05 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":3000000,\"maxContribution\":3000000,\"budgetYearMap\":{\"2027\":\"3000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112960\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-02 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":15,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"29000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112962\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-04 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":2,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112959\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-01 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112958\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-03 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"6000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}]}}"
+     "31094502"
     ]
    }
   },
@@ -64975,6 +64975,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Pillar IV: Upgrading the EU’s independent knowledge on China's Science, Technology and Innovation system"
+    ],
     "type": [
      "1"
     ],
@@ -64990,13 +64993,28 @@
     "identifier": [
      "HORIZON-WIDERA-2027-05-ERA-05"
     ],
+    "programmeDivision": [
+     "43121702",
+     "43121757",
+     "43108390"
+    ],
+    "crossCuttingPriorities": [
+     "AI",
+     "DigitalAgenda"
+    ],
     "programmePeriod": [
      "2021 - 2027"
     ],
     "deadlineDate": [
      "2027-03-11T00:00:00.000+0000"
     ],
+    "typesOfAction": [
+     "HORIZON  Research and Innovation Actions"
+    ],
     "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112961\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-05 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":3000000,\"maxContribution\":3000000,\"budgetYearMap\":{\"2027\":\"3000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112960\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-02 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":15,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"29000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112962\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-04 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":2,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112959\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-01 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112958\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-03 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"6000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}]}}"
+    ],
     "startDate": [
      "2026-12-08T00:00:00.000+0000"
     ],
@@ -65004,25 +65022,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
-    ],
-    "title": [
-     "Pillar IV: Upgrading the EU’s independent knowledge on China's Science, Technology and Innovation system"
-    ],
-    "programmeDivision": [
-     "43121702",
-     "43121757",
-     "43108390"
-    ],
-    "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
-    ],
-    "typesOfAction": [
-     "HORIZON  Research and Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112961\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-05 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":3000000,\"maxContribution\":3000000,\"budgetYearMap\":{\"2027\":\"3000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112960\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-02 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":15,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"29000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112962\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-04 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":2,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112959\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-01 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"112958\":[{\"action\":\"HORIZON-WIDERA-2027-05-ERA-03 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":6000000,\"maxContribution\":6000000,\"budgetYearMap\":{\"2027\":\"6000000\"},\"plannedOpeningDate\":\"2026-12-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}]}}"
+     "31094502"
     ]
    }
   },
