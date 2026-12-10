@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T14:58:19Z",
+ "fetched_at": "2026-12-10T16:56:22Z",
  "source": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
  "query": {
   "bool": {
@@ -22,8 +22,8 @@
    ]
   }
  },
- "total_results": 1038,
- "topic_count": 1037,
+ "total_results": 1037,
+ "topic_count": 1036,
  "topics": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/CEF-E-2023-PCI-STUDIES.json",
@@ -13599,71 +13599,6 @@
     ],
     "status": [
      "31094501"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2026-BIOHAW-01",
-   "reference": "52617886TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-10-08T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "EUBA-EFSA-2026-BIOHAW-01",
-     "EUBA-EFSA-2026-BIOHAW-01"
-    ],
-    "language": [
-     "en"
-    ],
-    "title": [
-     "Support to EFSA in the risk assessment of alternative methods for the use and disposal of animal by-products and derived products"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "EUBA-EFSA-2026-BIOHAW-01"
-    ],
-    "callTitle": [
-     "Support to EFSA in the risk assessment of alternative methods for the use and disposal of animal by-products and derived products"
-    ],
-    "frameworkProgramme": [
-     "45532249"
-    ],
-    "identifier": [
-     "EUBA-EFSA-2026-BIOHAW-01"
-    ],
-    "programmeDivision": [
-     "45532245"
-    ],
-    "crossCuttingPriorities": [],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-10T00:00:00.000+0000"
-    ],
-    "typesOfAction": [
-     "EUBA Type of Action"
-    ],
-    "tags": [
-     "Risk assessment",
-     "alternative methods",
-     "animal by-products",
-     "biological hazards"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"115821\":[{\"action\":\"EUBA-EFSA-2026-BIOHAW-01 - EUBA EUBA Type of Action\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"300000\"},\"plannedOpeningDate\":\"2026-10-08\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-10\"]}]}}"
-    ],
-    "startDate": [
-     "2026-10-08T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
     ]
    }
   },
