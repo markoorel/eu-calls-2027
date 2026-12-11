@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T16:56:22Z",
+ "fetched_at": "2026-12-11T18:17:55Z",
  "source": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
  "query": {
   "bool": {
@@ -22,8 +22,8 @@
    ]
   }
  },
- "total_results": 1037,
- "topic_count": 1036,
+ "total_results": 1039,
+ "topic_count": 1038,
  "topics": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/CEF-E-2023-PCI-STUDIES.json",
@@ -7923,6 +7923,177 @@
     ],
     "status": [
      "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA",
+   "reference": "53381931TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-16T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA",
+     "ERASMUS-EDU-2026-NARIC-EHEA",
+     "Bachelor's or equivalent",
+     "Bologna process - related to Modernisation of Higher Education",
+     "Doctoral or equivalent",
+     "EU/national educational policies",
+     "Erasmus+",
+     "European  transparency tools for validation ECVET",
+     "European transparency tools for validation ECTS",
+     "Fostering policy dialogue with Third countries",
+     "Governance and funding of education and training institutions",
+     "ICT's interoperability in education",
+     "Implementation of Lifelong Learning policies",
+     "Inclusive Education",
+     "Informal and non formal learning",
+     "Initial Vocational Education & Training (VET)",
+     "Knowledge triangle between education",
+     "Learning mobility (including virtual and blended)",
+     "Learning outcomes",
+     "Master's or equivalent",
+     "Mobility in Vocational Education & Training (VET)",
+     "Modernisation of Higher Education",
+     "Open Educational Resources and Practices",
+     "Promotion of employability",
+     "Qualification",
+     "Qualitative and quantitative assessment of education systems",
+     "Quality assurance",
+     "Quality of adult learning",
+     "Quality of education/educational products",
+     "Short - cycle tertiary",
+     "validation of non-formal and informal learning"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "European Higher Education Area (EHEA)"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "ERASMUS-EDU-2026-NARIC-EHEA"
+    ],
+    "callTitle": [
+     "Automatic recognition of qualifications and learning periods abroad, and European Higher Education Area (EHEA)"
+    ],
+    "frameworkProgramme": [
+     "43353764"
+    ],
+    "identifier": [
+     "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA"
+    ],
+    "programmeDivision": [
+     "43433638"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-07-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "ERASMUS Lump Sum Grants"
+    ],
+    "tags": [
+     "Bologna process",
+     "EHEA",
+     "European Higher Education Area"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"117399\":[{\"action\":\"ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2026\":\"3000000\"},\"plannedOpeningDate\":\"2026-12-16\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-07-15\"]}],\"117398\":[{\"action\":\"ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2026\":\"6000000\"},\"plannedOpeningDate\":\"2026-12-16\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-07-15\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-16T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC",
+   "reference": "53381968TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-16T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC",
+     "ERASMUS-EDU-2026-NARIC-EHEA",
+     "Bachelor's or equivalent",
+     "Doctoral or equivalent",
+     "Master's or equivalent",
+     "Qualifications",
+     "Quality assurance",
+     "Secondary Upper Education / VET",
+     "Short - cycle tertiary",
+     "qualification level",
+     "recognition of qualifications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "National Academic Recognition Information Centres (NARIC)"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "ERASMUS-EDU-2026-NARIC-EHEA"
+    ],
+    "callTitle": [
+     "Automatic recognition of qualifications and learning periods abroad, and European Higher Education Area (EHEA)"
+    ],
+    "frameworkProgramme": [
+     "43353764"
+    ],
+    "identifier": [
+     "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC"
+    ],
+    "programmeDivision": [
+     "43433350"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-07-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "ERASMUS Lump Sum Grants"
+    ],
+    "tags": [
+     "NARIC",
+     "National Academic Recognition Information Centres"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"117399\":[{\"action\":\"ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2026\":\"3000000\"},\"plannedOpeningDate\":\"2026-12-16\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-07-15\"]}],\"117398\":[{\"action\":\"ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2026\":\"6000000\"},\"plannedOpeningDate\":\"2026-12-16\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-07-15\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-16T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
     ]
    }
   },
@@ -60908,7 +61079,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -61055,6 +61226,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "MSCA Staff Exchanges 2027"
+    ],
     "type": [
      "1"
     ],
@@ -61070,13 +61244,26 @@
     "identifier": [
      "HORIZON-MSCA-2027-SE-01-01"
     ],
+    "programmeDivision": [
+     "43108497",
+     "43108473",
+     "43108394",
+     "43108390"
+    ],
+    "crossCuttingPriorities": [],
     "programmePeriod": [
      "2021 - 2027"
     ],
     "deadlineDate": [
      "2027-04-13T00:00:00.000+0000"
     ],
+    "typesOfAction": [
+     "HORIZON TMA MSCA Staff Exchanges"
+    ],
     "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112995\":[{\"action\":\"HORIZON-MSCA-2027-SE-01-01 - HORIZON-TMA-MSCA-SE HORIZON TMA MSCA Staff Exchanges\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"95147149\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-13\"]}]}}"
+    ],
     "startDate": [
      "2026-12-15T00:00:00.000+0000"
     ],
@@ -61085,22 +61272,6 @@
     ],
     "status": [
      "31094501"
-    ],
-    "title": [
-     "MSCA Staff Exchanges 2027"
-    ],
-    "programmeDivision": [
-     "43108497",
-     "43108473",
-     "43108394",
-     "43108390"
-    ],
-    "crossCuttingPriorities": [],
-    "typesOfAction": [
-     "HORIZON TMA MSCA Staff Exchanges"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112995\":[{\"action\":\"HORIZON-MSCA-2027-SE-01-01 - HORIZON-TMA-MSCA-SE HORIZON TMA MSCA Staff Exchanges\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"95147149\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-13\"]}]}}"
     ]
    }
   },
