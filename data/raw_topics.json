@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T17:33:24Z",
+ "fetched_at": "2026-12-15T21:46:34Z",
  "source": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
  "query": {
   "bool": {
@@ -22,8 +22,8 @@
    ]
   }
  },
- "total_results": 1040,
- "topic_count": 1039,
+ "total_results": 1038,
+ "topic_count": 1037,
  "topics": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/CEF-E-2023-PCI-STUDIES.json",
@@ -7191,14 +7191,14 @@
      "2021 - 2027"
     ],
     "deadlineDate": [
-     "2026-12-15T00:00:00.000+0000"
+     "2027-02-02T00:00:00.000+0000"
     ],
     "typesOfAction": [
      "EDF Lump Sum Grants"
     ],
     "tags": [],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[],\"budgetTopicActionMap\":{\"116321\":[{\"action\":\"EDF-EDIP-P-2026-FNLC-CSA-PREP - EDF-LS EDF Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{},\"plannedOpeningDate\":\"2026-10-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-15\"]}]}}"
+     "{\"budgetYearsColumns\":[],\"budgetTopicActionMap\":{\"116321\":[{\"action\":\"EDF-EDIP-P-2026-FNLC-CSA-PREP - EDF-LS EDF Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{},\"plannedOpeningDate\":\"2026-10-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-02-02\"]}]}}"
     ],
     "startDate": [
      "2026-10-15T00:00:00.000+0000"
@@ -36721,18 +36721,18 @@
      "HORIZON-CL5-2027-03-D5-03"
     ],
     "programmeDivision": [
+     "43108390",
      "43108541",
      "43120821",
      "43121073",
      "43121078",
-     "43121083",
-     "43108390"
+     "43121083"
     ],
     "crossCuttingPriorities": [
      "PART-COPROGR",
      "AI",
-     "DigitalAgenda",
-     "EoscAndFairData"
+     "EoscAndFairData",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -36754,7 +36754,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -36772,6 +36772,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Demonstration of zero emission coaches and buses in long distance operations (2ZERO Partnership)"
+    ],
     "type": [
      "1"
     ],
@@ -36787,13 +36790,32 @@
     "identifier": [
      "HORIZON-CL5-2027-03-D5-04"
     ],
+    "programmeDivision": [
+     "43108390",
+     "43108541",
+     "43120821",
+     "43121073",
+     "43121078",
+     "43121083"
+    ],
+    "crossCuttingPriorities": [
+     "PART-COPROGR",
+     "DigitalAgenda",
+     "AI"
+    ],
     "programmePeriod": [
      "2021 - 2027"
     ],
     "deadlineDate": [
      "2027-04-14T00:00:00.000+0000"
     ],
+    "typesOfAction": [
+     "HORIZON Innovation Actions"
+    ],
     "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112963\":[{\"action\":\"HORIZON-CL5-2027-03-D5-17 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"14000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112965\":[{\"action\":\"HORIZON-CL5-2027-03-D5-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"8000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112964\":[{\"action\":\"HORIZON-CL5-2027-03-D5-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112967\":[{\"action\":\"HORIZON-CL5-2027-03-D5-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13500000,\"maxContribution\":13500000,\"budgetYearMap\":{\"2027\":\"13500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112966\":[{\"action\":\"HORIZON-CL5-2027-03-D5-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":5000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"24000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112969\":[{\"action\":\"HORIZON-CL5-2027-03-D5-15 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112968\":[{\"action\":\"HORIZON-CL5-2027-03-D5-08 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112971\":[{\"action\":\"HORIZON-CL5-2027-03-D5-18 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112970\":[{\"action\":\"HORIZON-CL5-2027-03-D5-20 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112973\":[{\"action\":\"HORIZON-CL5-2027-03-D5-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":6500000,\"maxContribution\":6500000,\"budgetYearMap\":{\"2027\":\"6500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112972\":[{\"action\":\"HORIZON-CL5-2027-03-D5-16 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}]}}"
+    ],
     "startDate": [
      "2026-12-15T00:00:00.000+0000"
     ],
@@ -36801,29 +36823,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
-    ],
-    "title": [
-     "Demonstration of zero emission coaches and buses in long distance operations (2ZERO Partnership)"
-    ],
-    "programmeDivision": [
-     "43108541",
-     "43120821",
-     "43121073",
-     "43121078",
-     "43121083",
-     "43108390"
-    ],
-    "crossCuttingPriorities": [
-     "PART-COPROGR",
-     "AI",
-     "DigitalAgenda"
-    ],
-    "typesOfAction": [
-     "HORIZON Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112963\":[{\"action\":\"HORIZON-CL5-2027-03-D5-17 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"14000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112965\":[{\"action\":\"HORIZON-CL5-2027-03-D5-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"8000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112964\":[{\"action\":\"HORIZON-CL5-2027-03-D5-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112967\":[{\"action\":\"HORIZON-CL5-2027-03-D5-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13500000,\"maxContribution\":13500000,\"budgetYearMap\":{\"2027\":\"13500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112966\":[{\"action\":\"HORIZON-CL5-2027-03-D5-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":5000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"24000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112969\":[{\"action\":\"HORIZON-CL5-2027-03-D5-15 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112968\":[{\"action\":\"HORIZON-CL5-2027-03-D5-08 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112971\":[{\"action\":\"HORIZON-CL5-2027-03-D5-18 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112970\":[{\"action\":\"HORIZON-CL5-2027-03-D5-20 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112973\":[{\"action\":\"HORIZON-CL5-2027-03-D5-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":6500000,\"maxContribution\":6500000,\"budgetYearMap\":{\"2027\":\"6500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112972\":[{\"action\":\"HORIZON-CL5-2027-03-D5-16 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}]}}"
+     "31094502"
     ]
    }
   },
@@ -36841,6 +36841,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Higher Voltage, Megawatt Charging System compatible, modular powertrain for Heavy Duty Vehicles (HDV) (2ZERO Partnership)"
+    ],
     "type": [
      "1"
     ],
@@ -36856,13 +36859,32 @@
     "identifier": [
      "HORIZON-CL5-2027-03-D5-05"
     ],
+    "programmeDivision": [
+     "43108390",
+     "43108541",
+     "43120821",
+     "43121073",
+     "43121078",
+     "43121083"
+    ],
+    "crossCuttingPriorities": [
+     "PART-COPROGR",
+     "DigitalAgenda",
+     "AI"
+    ],
     "programmePeriod": [
      "2021 - 2027"
     ],
     "deadlineDate": [
      "2027-04-14T00:00:00.000+0000"
     ],
+    "typesOfAction": [
+     "HORIZON Innovation Actions"
+    ],
     "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112963\":[{\"action\":\"HORIZON-CL5-2027-03-D5-17 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"14000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112965\":[{\"action\":\"HORIZON-CL5-2027-03-D5-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"8000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112964\":[{\"action\":\"HORIZON-CL5-2027-03-D5-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112967\":[{\"action\":\"HORIZON-CL5-2027-03-D5-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13500000,\"maxContribution\":13500000,\"budgetYearMap\":{\"2027\":\"13500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112966\":[{\"action\":\"HORIZON-CL5-2027-03-D5-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":5000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"24000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112969\":[{\"action\":\"HORIZON-CL5-2027-03-D5-15 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112968\":[{\"action\":\"HORIZON-CL5-2027-03-D5-08 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112971\":[{\"action\":\"HORIZON-CL5-2027-03-D5-18 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112970\":[{\"action\":\"HORIZON-CL5-2027-03-D5-20 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112973\":[{\"action\":\"HORIZON-CL5-2027-03-D5-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":6500000,\"maxContribution\":6500000,\"budgetYearMap\":{\"2027\":\"6500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112972\":[{\"action\":\"HORIZON-CL5-2027-03-D5-16 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}]}}"
+    ],
     "startDate": [
      "2026-12-15T00:00:00.000+0000"
     ],
@@ -36870,29 +36892,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
-    ],
-    "title": [
-     "Higher Voltage, Megawatt Charging System compatible, modular powertrain for Heavy Duty Vehicles (HDV) (2ZERO Partnership)"
-    ],
-    "programmeDivision": [
-     "43108541",
-     "43120821",
-     "43121073",
-     "43121078",
-     "43121083",
-     "43108390"
-    ],
-    "crossCuttingPriorities": [
-     "PART-COPROGR",
-     "AI",
-     "DigitalAgenda"
-    ],
-    "typesOfAction": [
-     "HORIZON Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112963\":[{\"action\":\"HORIZON-CL5-2027-03-D5-17 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"14000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112965\":[{\"action\":\"HORIZON-CL5-2027-03-D5-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"8000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112964\":[{\"action\":\"HORIZON-CL5-2027-03-D5-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112967\":[{\"action\":\"HORIZON-CL5-2027-03-D5-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13500000,\"maxContribution\":13500000,\"budgetYearMap\":{\"2027\":\"13500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112966\":[{\"action\":\"HORIZON-CL5-2027-03-D5-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":5000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"24000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112969\":[{\"action\":\"HORIZON-CL5-2027-03-D5-15 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112968\":[{\"action\":\"HORIZON-CL5-2027-03-D5-08 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112971\":[{\"action\":\"HORIZON-CL5-2027-03-D5-18 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112970\":[{\"action\":\"HORIZON-CL5-2027-03-D5-20 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112973\":[{\"action\":\"HORIZON-CL5-2027-03-D5-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":6500000,\"maxContribution\":6500000,\"budgetYearMap\":{\"2027\":\"6500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112972\":[{\"action\":\"HORIZON-CL5-2027-03-D5-16 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}]}}"
+     "31094502"
     ]
    }
   },
@@ -36910,6 +36910,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)"
+    ],
     "type": [
      "1"
     ],
@@ -36925,13 +36928,34 @@
     "identifier": [
      "HORIZON-CL5-2027-03-D5-06"
     ],
+    "programmeDivision": [
+     "43108390",
+     "43108541",
+     "43120821",
+     "43121073",
+     "43121078",
+     "43121083"
+    ],
+    "crossCuttingPriorities": [
+     "INCO",
+     "DigitalAgenda",
+     "PART-COPROGR",
+     "SSH",
+     "AI"
+    ],
     "programmePeriod": [
      "2021 - 2027"
     ],
     "deadlineDate": [
      "2027-04-14T00:00:00.000+0000"
     ],
+    "typesOfAction": [
+     "HORIZON Innovation Actions"
+    ],
     "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112963\":[{\"action\":\"HORIZON-CL5-2027-03-D5-17 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"14000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112965\":[{\"action\":\"HORIZON-CL5-2027-03-D5-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"8000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112964\":[{\"action\":\"HORIZON-CL5-2027-03-D5-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112967\":[{\"action\":\"HORIZON-CL5-2027-03-D5-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13500000,\"maxContribution\":13500000,\"budgetYearMap\":{\"2027\":\"13500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112966\":[{\"action\":\"HORIZON-CL5-2027-03-D5-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":5000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"24000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112969\":[{\"action\":\"HORIZON-CL5-2027-03-D5-15 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112968\":[{\"action\":\"HORIZON-CL5-2027-03-D5-08 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112971\":[{\"action\":\"HORIZON-CL5-2027-03-D5-18 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112970\":[{\"action\":\"HORIZON-CL5-2027-03-D5-20 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112973\":[{\"action\":\"HORIZON-CL5-2027-03-D5-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":6500000,\"maxContribution\":6500000,\"budgetYearMap\":{\"2027\":\"6500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112972\":[{\"action\":\"HORIZON-CL5-2027-03-D5-16 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}]}}"
+    ],
     "startDate": [
      "2026-12-15T00:00:00.000+0000"
     ],
@@ -36939,31 +36963,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
-    ],
-    "title": [
-     "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)"
-    ],
-    "programmeDivision": [
-     "43108541",
-     "43120821",
-     "43121073",
-     "43121078",
-     "43121083",
-     "43108390"
-    ],
-    "crossCuttingPriorities": [
-     "SSH",
-     "PART-COPROGR",
-     "INCO",
-     "AI",
-     "DigitalAgenda"
-    ],
-    "typesOfAction": [
-     "HORIZON Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112963\":[{\"action\":\"HORIZON-CL5-2027-03-D5-17 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"14000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112965\":[{\"action\":\"HORIZON-CL5-2027-03-D5-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"8000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112964\":[{\"action\":\"HORIZON-CL5-2027-03-D5-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112967\":[{\"action\":\"HORIZON-CL5-2027-03-D5-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13500000,\"maxContribution\":13500000,\"budgetYearMap\":{\"2027\":\"13500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112966\":[{\"action\":\"HORIZON-CL5-2027-03-D5-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":5000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"24000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112969\":[{\"action\":\"HORIZON-CL5-2027-03-D5-15 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112968\":[{\"action\":\"HORIZON-CL5-2027-03-D5-08 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112971\":[{\"action\":\"HORIZON-CL5-2027-03-D5-18 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112970\":[{\"action\":\"HORIZON-CL5-2027-03-D5-20 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112973\":[{\"action\":\"HORIZON-CL5-2027-03-D5-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":6500000,\"maxContribution\":6500000,\"budgetYearMap\":{\"2027\":\"6500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112972\":[{\"action\":\"HORIZON-CL5-2027-03-D5-16 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}]}}"
+     "31094502"
     ]
    }
   },
@@ -36981,6 +36981,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation"
+    ],
     "type": [
      "1"
     ],
@@ -36996,13 +36999,31 @@
     "identifier": [
      "HORIZON-CL5-2027-03-D5-08"
     ],
+    "programmeDivision": [
+     "43108390",
+     "43108541",
+     "43120821",
+     "43121073",
+     "43121078",
+     "43121083"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
     "programmePeriod": [
      "2021 - 2027"
     ],
     "deadlineDate": [
      "2027-04-14T00:00:00.000+0000"
     ],
+    "typesOfAction": [
+     "HORIZON  Research and Innovation Actions"
+    ],
     "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112963\":[{\"action\":\"HORIZON-CL5-2027-03-D5-17 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"14000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112965\":[{\"action\":\"HORIZON-CL5-2027-03-D5-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"8000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112964\":[{\"action\":\"HORIZON-CL5-2027-03-D5-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112967\":[{\"action\":\"HORIZON-CL5-2027-03-D5-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13500000,\"maxContribution\":13500000,\"budgetYearMap\":{\"2027\":\"13500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112966\":[{\"action\":\"HORIZON-CL5-2027-03-D5-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":5000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"24000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112969\":[{\"action\":\"HORIZON-CL5-2027-03-D5-15 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112968\":[{\"action\":\"HORIZON-CL5-2027-03-D5-08 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112971\":[{\"action\":\"HORIZON-CL5-2027-03-D5-18 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112970\":[{\"action\":\"HORIZON-CL5-2027-03-D5-20 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112973\":[{\"action\":\"HORIZON-CL5-2027-03-D5-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":6500000,\"maxContribution\":6500000,\"budgetYearMap\":{\"2027\":\"6500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112972\":[{\"action\":\"HORIZON-CL5-2027-03-D5-16 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}]}}"
+    ],
     "startDate": [
      "2026-12-15T00:00:00.000+0000"
     ],
@@ -37010,28 +37031,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
-    ],
-    "title": [
-     "Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation"
-    ],
-    "programmeDivision": [
-     "43108541",
-     "43120821",
-     "43121073",
-     "43121078",
-     "43121083",
-     "43108390"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
-    ],
-    "typesOfAction": [
-     "HORIZON  Research and Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112963\":[{\"action\":\"HORIZON-CL5-2027-03-D5-17 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"14000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112965\":[{\"action\":\"HORIZON-CL5-2027-03-D5-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"8000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112964\":[{\"action\":\"HORIZON-CL5-2027-03-D5-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112967\":[{\"action\":\"HORIZON-CL5-2027-03-D5-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13500000,\"maxContribution\":13500000,\"budgetYearMap\":{\"2027\":\"13500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112966\":[{\"action\":\"HORIZON-CL5-2027-03-D5-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":5000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"24000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112969\":[{\"action\":\"HORIZON-CL5-2027-03-D5-15 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112968\":[{\"action\":\"HORIZON-CL5-2027-03-D5-08 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112971\":[{\"action\":\"HORIZON-CL5-2027-03-D5-18 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112970\":[{\"action\":\"HORIZON-CL5-2027-03-D5-20 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112973\":[{\"action\":\"HORIZON-CL5-2027-03-D5-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":6500000,\"maxContribution\":6500000,\"budgetYearMap\":{\"2027\":\"6500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112972\":[{\"action\":\"HORIZON-CL5-2027-03-D5-16 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}]}}"
+     "31094502"
     ]
    }
   },
@@ -37049,6 +37049,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Onboard renewable energy solutions and energy saving measures to reduce the fuel consumption of ships by at least 55% (ZEWT Partnership)"
+    ],
     "type": [
      "1"
     ],
@@ -37064,13 +37067,32 @@
     "identifier": [
      "HORIZON-CL5-2027-03-D5-14"
     ],
+    "programmeDivision": [
+     "43108390",
+     "43108541",
+     "43120821",
+     "43121073",
+     "43121078",
+     "43121083"
+    ],
+    "crossCuttingPriorities": [
+     "PART-COPROGR",
+     "DigitalAgenda",
+     "AI"
+    ],
     "programmePeriod": [
      "2021 - 2027"
     ],
     "deadlineDate": [
      "2027-04-14T00:00:00.000+0000"
     ],
+    "typesOfAction": [
+     "HORIZON Innovation Actions"
+    ],
     "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112963\":[{\"action\":\"HORIZON-CL5-2027-03-D5-17 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"14000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112965\":[{\"action\":\"HORIZON-CL5-2027-03-D5-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"8000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112964\":[{\"action\":\"HORIZON-CL5-2027-03-D5-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112967\":[{\"action\":\"HORIZON-CL5-2027-03-D5-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13500000,\"maxContribution\":13500000,\"budgetYearMap\":{\"2027\":\"13500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112966\":[{\"action\":\"HORIZON-CL5-2027-03-D5-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":5000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"24000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112969\":[{\"action\":\"HORIZON-CL5-2027-03-D5-15 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112968\":[{\"action\":\"HORIZON-CL5-2027-03-D5-08 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112971\":[{\"action\":\"HORIZON-CL5-2027-03-D5-18 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112970\":[{\"action\":\"HORIZON-CL5-2027-03-D5-20 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112973\":[{\"action\":\"HORIZON-CL5-2027-03-D5-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":6500000,\"maxContribution\":6500000,\"budgetYearMap\":{\"2027\":\"6500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112972\":[{\"action\":\"HORIZON-CL5-2027-03-D5-16 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}]}}"
+    ],
     "startDate": [
      "2026-12-15T00:00:00.000+0000"
     ],
@@ -37078,29 +37100,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
-    ],
-    "title": [
-     "Onboard renewable energy solutions and energy saving measures to reduce the fuel consumption of ships by at least 55% (ZEWT Partnership)"
-    ],
-    "programmeDivision": [
-     "43108541",
-     "43120821",
-     "43121073",
-     "43121078",
-     "43121083",
-     "43108390"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda",
-     "PART-COPROGR"
-    ],
-    "typesOfAction": [
-     "HORIZON Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112963\":[{\"action\":\"HORIZON-CL5-2027-03-D5-17 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"14000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112965\":[{\"action\":\"HORIZON-CL5-2027-03-D5-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"8000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112964\":[{\"action\":\"HORIZON-CL5-2027-03-D5-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112967\":[{\"action\":\"HORIZON-CL5-2027-03-D5-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13500000,\"maxContribution\":13500000,\"budgetYearMap\":{\"2027\":\"13500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112966\":[{\"action\":\"HORIZON-CL5-2027-03-D5-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":5000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"24000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112969\":[{\"action\":\"HORIZON-CL5-2027-03-D5-15 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112968\":[{\"action\":\"HORIZON-CL5-2027-03-D5-08 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112971\":[{\"action\":\"HORIZON-CL5-2027-03-D5-18 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112970\":[{\"action\":\"HORIZON-CL5-2027-03-D5-20 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112973\":[{\"action\":\"HORIZON-CL5-2027-03-D5-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":6500000,\"maxContribution\":6500000,\"budgetYearMap\":{\"2027\":\"6500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112972\":[{\"action\":\"HORIZON-CL5-2027-03-D5-16 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}]}}"
+     "31094502"
     ]
    }
   },
@@ -37118,6 +37118,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Prospective evaluation of nuclear power potential for shipping (ZEWT Partnership)"
+    ],
     "type": [
      "1"
     ],
@@ -37133,13 +37136,33 @@
     "identifier": [
      "HORIZON-CL5-2027-03-D5-15"
     ],
+    "programmeDivision": [
+     "43108390",
+     "43108541",
+     "43120821",
+     "43121073",
+     "43121078",
+     "43121083"
+    ],
+    "crossCuttingPriorities": [
+     "INCO",
+     "DigitalAgenda",
+     "PART-COPROGR",
+     "AI"
+    ],
     "programmePeriod": [
      "2021 - 2027"
     ],
     "deadlineDate": [
      "2027-04-14T00:00:00.000+0000"
     ],
+    "typesOfAction": [
+     "HORIZON Coordination and Support Actions"
+    ],
     "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112963\":[{\"action\":\"HORIZON-CL5-2027-03-D5-17 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"14000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112965\":[{\"action\":\"HORIZON-CL5-2027-03-D5-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"8000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112964\":[{\"action\":\"HORIZON-CL5-2027-03-D5-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112967\":[{\"action\":\"HORIZON-CL5-2027-03-D5-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13500000,\"maxContribution\":13500000,\"budgetYearMap\":{\"2027\":\"13500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112966\":[{\"action\":\"HORIZON-CL5-2027-03-D5-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":5000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"24000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112969\":[{\"action\":\"HORIZON-CL5-2027-03-D5-15 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112968\":[{\"action\":\"HORIZON-CL5-2027-03-D5-08 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112971\":[{\"action\":\"HORIZON-CL5-2027-03-D5-18 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112970\":[{\"action\":\"HORIZON-CL5-2027-03-D5-20 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112973\":[{\"action\":\"HORIZON-CL5-2027-03-D5-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":6500000,\"maxContribution\":6500000,\"budgetYearMap\":{\"2027\":\"6500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112972\":[{\"action\":\"HORIZON-CL5-2027-03-D5-16 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}]}}"
+    ],
     "startDate": [
      "2026-12-15T00:00:00.000+0000"
     ],
@@ -37147,30 +37170,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
-    ],
-    "title": [
-     "Prospective evaluation of nuclear power potential for shipping (ZEWT Partnership)"
-    ],
-    "programmeDivision": [
-     "43108541",
-     "43120821",
-     "43121073",
-     "43121078",
-     "43121083",
-     "43108390"
-    ],
-    "crossCuttingPriorities": [
-     "INCO",
-     "AI",
-     "DigitalAgenda",
-     "PART-COPROGR"
-    ],
-    "typesOfAction": [
-     "HORIZON Coordination and Support Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112963\":[{\"action\":\"HORIZON-CL5-2027-03-D5-17 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"14000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112965\":[{\"action\":\"HORIZON-CL5-2027-03-D5-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"8000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112964\":[{\"action\":\"HORIZON-CL5-2027-03-D5-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112967\":[{\"action\":\"HORIZON-CL5-2027-03-D5-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13500000,\"maxContribution\":13500000,\"budgetYearMap\":{\"2027\":\"13500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112966\":[{\"action\":\"HORIZON-CL5-2027-03-D5-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":5000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"24000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112969\":[{\"action\":\"HORIZON-CL5-2027-03-D5-15 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112968\":[{\"action\":\"HORIZON-CL5-2027-03-D5-08 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112971\":[{\"action\":\"HORIZON-CL5-2027-03-D5-18 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112970\":[{\"action\":\"HORIZON-CL5-2027-03-D5-20 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112973\":[{\"action\":\"HORIZON-CL5-2027-03-D5-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":6500000,\"maxContribution\":6500000,\"budgetYearMap\":{\"2027\":\"6500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112972\":[{\"action\":\"HORIZON-CL5-2027-03-D5-16 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}]}}"
+     "31094502"
     ]
    }
   },
@@ -37207,17 +37207,17 @@
      "HORIZON-CL5-2027-03-D5-16"
     ],
     "programmeDivision": [
+     "43108390",
      "43108541",
      "43120821",
      "43121073",
      "43121078",
-     "43121083",
-     "43108390"
+     "43121083"
     ],
     "crossCuttingPriorities": [
-     "AI",
      "DigitalAgenda",
-     "PART-COPROGR"
+     "PART-COPROGR",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -37239,7 +37239,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -37257,6 +37257,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)"
+    ],
     "type": [
      "1"
     ],
@@ -37272,13 +37275,33 @@
     "identifier": [
      "HORIZON-CL5-2027-03-D5-17"
     ],
+    "programmeDivision": [
+     "43108390",
+     "43108541",
+     "43120821",
+     "43121073",
+     "43121078",
+     "43121083"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "OCEAN",
+     "PART-COPROGR",
+     "AI"
+    ],
     "programmePeriod": [
      "2021 - 2027"
     ],
     "deadlineDate": [
      "2027-04-14T00:00:00.000+0000"
     ],
+    "typesOfAction": [
+     "HORIZON  Research and Innovation Actions"
+    ],
     "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112963\":[{\"action\":\"HORIZON-CL5-2027-03-D5-17 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"14000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112965\":[{\"action\":\"HORIZON-CL5-2027-03-D5-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"8000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112964\":[{\"action\":\"HORIZON-CL5-2027-03-D5-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112967\":[{\"action\":\"HORIZON-CL5-2027-03-D5-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13500000,\"maxContribution\":13500000,\"budgetYearMap\":{\"2027\":\"13500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112966\":[{\"action\":\"HORIZON-CL5-2027-03-D5-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":5000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"24000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112969\":[{\"action\":\"HORIZON-CL5-2027-03-D5-15 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112968\":[{\"action\":\"HORIZON-CL5-2027-03-D5-08 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112971\":[{\"action\":\"HORIZON-CL5-2027-03-D5-18 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112970\":[{\"action\":\"HORIZON-CL5-2027-03-D5-20 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112973\":[{\"action\":\"HORIZON-CL5-2027-03-D5-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":6500000,\"maxContribution\":6500000,\"budgetYearMap\":{\"2027\":\"6500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112972\":[{\"action\":\"HORIZON-CL5-2027-03-D5-16 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}]}}"
+    ],
     "startDate": [
      "2026-12-15T00:00:00.000+0000"
     ],
@@ -37286,30 +37309,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
-    ],
-    "title": [
-     "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)"
-    ],
-    "programmeDivision": [
-     "43108541",
-     "43120821",
-     "43121073",
-     "43121078",
-     "43121083",
-     "43108390"
-    ],
-    "crossCuttingPriorities": [
-     "OCEAN",
-     "AI",
-     "DigitalAgenda",
-     "PART-COPROGR"
-    ],
-    "typesOfAction": [
-     "HORIZON  Research and Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112963\":[{\"action\":\"HORIZON-CL5-2027-03-D5-17 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"14000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112965\":[{\"action\":\"HORIZON-CL5-2027-03-D5-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"8000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112964\":[{\"action\":\"HORIZON-CL5-2027-03-D5-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112967\":[{\"action\":\"HORIZON-CL5-2027-03-D5-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13500000,\"maxContribution\":13500000,\"budgetYearMap\":{\"2027\":\"13500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112966\":[{\"action\":\"HORIZON-CL5-2027-03-D5-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":5000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"24000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112969\":[{\"action\":\"HORIZON-CL5-2027-03-D5-15 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112968\":[{\"action\":\"HORIZON-CL5-2027-03-D5-08 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112971\":[{\"action\":\"HORIZON-CL5-2027-03-D5-18 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112970\":[{\"action\":\"HORIZON-CL5-2027-03-D5-20 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112973\":[{\"action\":\"HORIZON-CL5-2027-03-D5-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":6500000,\"maxContribution\":6500000,\"budgetYearMap\":{\"2027\":\"6500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112972\":[{\"action\":\"HORIZON-CL5-2027-03-D5-16 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}]}}"
+     "31094502"
     ]
    }
   },
@@ -37327,6 +37327,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Enhanced electric operation and battery durability (ZEWT Partnership)"
+    ],
     "type": [
      "1"
     ],
@@ -37342,13 +37345,32 @@
     "identifier": [
      "HORIZON-CL5-2027-03-D5-18"
     ],
+    "programmeDivision": [
+     "43108390",
+     "43108541",
+     "43120821",
+     "43121073",
+     "43121078",
+     "43121083"
+    ],
+    "crossCuttingPriorities": [
+     "PART-COPROGR",
+     "DigitalAgenda",
+     "AI"
+    ],
     "programmePeriod": [
      "2021 - 2027"
     ],
     "deadlineDate": [
      "2027-04-14T00:00:00.000+0000"
     ],
+    "typesOfAction": [
+     "HORIZON Innovation Actions"
+    ],
     "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112963\":[{\"action\":\"HORIZON-CL5-2027-03-D5-17 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"14000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112965\":[{\"action\":\"HORIZON-CL5-2027-03-D5-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"8000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112964\":[{\"action\":\"HORIZON-CL5-2027-03-D5-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112967\":[{\"action\":\"HORIZON-CL5-2027-03-D5-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13500000,\"maxContribution\":13500000,\"budgetYearMap\":{\"2027\":\"13500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112966\":[{\"action\":\"HORIZON-CL5-2027-03-D5-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":5000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"24000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112969\":[{\"action\":\"HORIZON-CL5-2027-03-D5-15 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112968\":[{\"action\":\"HORIZON-CL5-2027-03-D5-08 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112971\":[{\"action\":\"HORIZON-CL5-2027-03-D5-18 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112970\":[{\"action\":\"HORIZON-CL5-2027-03-D5-20 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112973\":[{\"action\":\"HORIZON-CL5-2027-03-D5-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":6500000,\"maxContribution\":6500000,\"budgetYearMap\":{\"2027\":\"6500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112972\":[{\"action\":\"HORIZON-CL5-2027-03-D5-16 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}]}}"
+    ],
     "startDate": [
      "2026-12-15T00:00:00.000+0000"
     ],
@@ -37356,29 +37378,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
-    ],
-    "title": [
-     "Enhanced electric operation and battery durability (ZEWT Partnership)"
-    ],
-    "programmeDivision": [
-     "43108541",
-     "43120821",
-     "43121073",
-     "43121078",
-     "43121083",
-     "43108390"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda",
-     "PART-COPROGR"
-    ],
-    "typesOfAction": [
-     "HORIZON Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112963\":[{\"action\":\"HORIZON-CL5-2027-03-D5-17 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"14000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112965\":[{\"action\":\"HORIZON-CL5-2027-03-D5-06 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"8000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112964\":[{\"action\":\"HORIZON-CL5-2027-03-D5-05 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":8000000,\"maxContribution\":8000000,\"budgetYearMap\":{\"2027\":\"16000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112967\":[{\"action\":\"HORIZON-CL5-2027-03-D5-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13500000,\"maxContribution\":13500000,\"budgetYearMap\":{\"2027\":\"13500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112966\":[{\"action\":\"HORIZON-CL5-2027-03-D5-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":4,\"minContribution\":5000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"24000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112969\":[{\"action\":\"HORIZON-CL5-2027-03-D5-15 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":2000000,\"maxContribution\":2000000,\"budgetYearMap\":{\"2027\":\"2000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112968\":[{\"action\":\"HORIZON-CL5-2027-03-D5-08 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112971\":[{\"action\":\"HORIZON-CL5-2027-03-D5-18 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":10000000,\"maxContribution\":10000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112970\":[{\"action\":\"HORIZON-CL5-2027-03-D5-20 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":3500000,\"maxContribution\":3500000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112973\":[{\"action\":\"HORIZON-CL5-2027-03-D5-14 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":1,\"minContribution\":6500000,\"maxContribution\":6500000,\"budgetYearMap\":{\"2027\":\"6500000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}],\"112972\":[{\"action\":\"HORIZON-CL5-2027-03-D5-16 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-14\"]}]}}"
+     "31094502"
     ]
    }
   },
@@ -37415,16 +37415,16 @@
      "HORIZON-CL5-2027-03-D5-20"
     ],
     "programmeDivision": [
+     "43108390",
      "43108541",
      "43120821",
      "43121073",
      "43121078",
-     "43121083",
-     "43108390"
+     "43121083"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -37446,7 +37446,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -37464,6 +37464,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)"
+    ],
     "type": [
      "1"
     ],
@@ -37479,6 +37482,18 @@
     "identifier": [
      "HORIZON-CL5-2027-04-Two-Stage-D2-07"
     ],
+    "programmeDivision": [
+     "43108390",
+     "43108541",
+     "43120821",
+     "43120835",
+     "43121088"
+    ],
+    "crossCuttingPriorities": [
+     "PART-COPROGR",
+     "DigitalAgenda",
+     "AI"
+    ],
     "programmePeriod": [
      "2021 - 2027"
     ],
@@ -37486,7 +37501,13 @@
      "2027-04-14T00:00:00.000+0000",
      "2027-10-07T00:00:00.000+0000"
     ],
+    "typesOfAction": [
+     "HORIZON  Research and Innovation Actions"
+    ],
     "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112976\":[{\"action\":\"HORIZON-CL5-2027-04-Two-Stage-D2-07 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":10,\"minContribution\":4800000,\"maxContribution\":4800000,\"budgetYearMap\":{\"2027\":\"48000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"two-stage\",\"deadlineDates\":[\"2027-04-14\",\"2027-10-07\"]}],\"112975\":[{\"action\":\"HORIZON-CL5-2027-04-Two-Stage-D5-09 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"two-stage\",\"deadlineDates\":[\"2027-04-14\",\"2027-10-07\"]}]}}"
+    ],
     "startDate": [
      "2026-12-15T00:00:00.000+0000"
     ],
@@ -37494,28 +37515,7 @@
      "two-stage"
     ],
     "status": [
-     "31094501"
-    ],
-    "title": [
-     "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)"
-    ],
-    "programmeDivision": [
-     "43108541",
-     "43120821",
-     "43120835",
-     "43121088",
-     "43108390"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda",
-     "PART-COPROGR"
-    ],
-    "typesOfAction": [
-     "HORIZON  Research and Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112976\":[{\"action\":\"HORIZON-CL5-2027-04-Two-Stage-D2-07 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":10,\"minContribution\":4800000,\"maxContribution\":4800000,\"budgetYearMap\":{\"2027\":\"48000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"two-stage\",\"deadlineDates\":[\"2027-04-14\",\"2027-10-07\"]}],\"112975\":[{\"action\":\"HORIZON-CL5-2027-04-Two-Stage-D5-09 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"two-stage\",\"deadlineDates\":[\"2027-04-14\",\"2027-10-07\"]}]}}"
+     "31094502"
     ]
    }
   },
@@ -37533,6 +37533,9 @@
     "language": [
      "en"
     ],
+    "title": [
+     "Noise reduction breakthroughs for new ultraefficient aircraft"
+    ],
     "type": [
      "1"
     ],
@@ -37548,6 +37551,18 @@
     "identifier": [
      "HORIZON-CL5-2027-04-Two-Stage-D5-09"
     ],
+    "programmeDivision": [
+     "43108390",
+     "43108541",
+     "43120821",
+     "43121073",
+     "43121078",
+     "43121083"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
     "programmePeriod": [
      "2021 - 2027"
     ],
@@ -37555,7 +37570,13 @@
      "2027-04-14T00:00:00.000+0000",
      "2027-10-07T00:00:00.000+0000"
     ],
+    "typesOfAction": [
+     "HORIZON  Research and Innovation Actions"
+    ],
     "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112976\":[{\"action\":\"HORIZON-CL5-2027-04-Two-Stage-D2-07 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":10,\"minContribution\":4800000,\"maxContribution\":4800000,\"budgetYearMap\":{\"2027\":\"48000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"two-stage\",\"deadlineDates\":[\"2027-04-14\",\"2027-10-07\"]}],\"112975\":[{\"action\":\"HORIZON-CL5-2027-04-Two-Stage-D5-09 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"two-stage\",\"deadlineDates\":[\"2027-04-14\",\"2027-10-07\"]}]}}"
+    ],
     "startDate": [
      "2026-12-15T00:00:00.000+0000"
     ],
@@ -37563,28 +37584,7 @@
      "two-stage"
     ],
     "status": [
-     "31094501"
-    ],
-    "title": [
-     "Noise reduction breakthroughs for new ultraefficient aircraft"
-    ],
-    "programmeDivision": [
-     "43108541",
-     "43120821",
-     "43121073",
-     "43121078",
-     "43121083",
-     "43108390"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
-    ],
-    "typesOfAction": [
-     "HORIZON  Research and Innovation Actions"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"112976\":[{\"action\":\"HORIZON-CL5-2027-04-Two-Stage-D2-07 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":10,\"minContribution\":4800000,\"maxContribution\":4800000,\"budgetYearMap\":{\"2027\":\"48000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"two-stage\",\"deadlineDates\":[\"2027-04-14\",\"2027-10-07\"]}],\"112975\":[{\"action\":\"HORIZON-CL5-2027-04-Two-Stage-D5-09 - HORIZON-RIA HORIZON  Research and Innovation Actions\",\"expectedGrants\":2,\"minContribution\":2500000,\"maxContribution\":2500000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-15\",\"deadlineModel\":\"two-stage\",\"deadlineDates\":[\"2027-04-14\",\"2027-10-07\"]}]}}"
+     "31094502"
     ]
    }
   },
@@ -61339,7 +61339,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -66175,152 +66175,6 @@
     ],
     "startDate": [
      "2023-03-30T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ISF-2026-TF2-AG-CYBER-DIGITAL",
-   "reference": "52252019TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-09-15T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "ISF-2026-TF2-AG-CYBER-DIGITAL",
-     "ISF-2026-TF2-AG-CYBER"
-    ],
-    "language": [
-     "en"
-    ],
-    "title": [
-     "Digital Investigations"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "ISF-2026-TF2-AG-CYBER"
-    ],
-    "callTitle": [
-     "Digital Investigations and Standardisation"
-    ],
-    "frameworkProgramme": [
-     "43252368"
-    ],
-    "identifier": [
-     "ISF-2026-TF2-AG-CYBER-DIGITAL"
-    ],
-    "programmeDivision": [
-     "44477836",
-     "44477851",
-     "44477938"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-15T00:00:00.000+0000"
-    ],
-    "typesOfAction": [
-     "ISF Project Grants"
-    ],
-    "tags": [
-     "Cybercrime",
-     "Cybersecurity",
-     "Digital evidence",
-     "Digital investigations",
-     "Digital tools",
-     "Investigative tools",
-     "digital forensics"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"115304\":[{\"action\":\"ISF-2026-TF2-AG-CYBER-STANDARD - ISF-PJG ISF Project Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2026\":\"6200000\"},\"plannedOpeningDate\":\"2026-09-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-15\"]},{\"action\":\"ISF-2026-TF2-AG-CYBER-DIGITAL - ISF-PJG ISF Project Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2026\":\"6200000\"},\"plannedOpeningDate\":\"2026-09-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-15\"]}]}}"
-    ],
-    "startDate": [
-     "2026-09-15T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094502"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ISF-2026-TF2-AG-CYBER-STANDARD",
-   "reference": "52252040TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2026-09-15T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "ISF-2026-TF2-AG-CYBER-STANDARD",
-     "ISF-2026-TF2-AG-CYBER"
-    ],
-    "language": [
-     "en"
-    ],
-    "title": [
-     "Standardisation"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "ISF-2026-TF2-AG-CYBER"
-    ],
-    "callTitle": [
-     "Digital Investigations and Standardisation"
-    ],
-    "frameworkProgramme": [
-     "43252368"
-    ],
-    "identifier": [
-     "ISF-2026-TF2-AG-CYBER-STANDARD"
-    ],
-    "programmeDivision": [
-     "44477851",
-     "44477922",
-     "44477938"
-    ],
-    "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-15T00:00:00.000+0000"
-    ],
-    "typesOfAction": [
-     "ISF Project Grants"
-    ],
-    "tags": [
-     "Digital investigations",
-     "Digital tools",
-     "Encryption",
-     "Investigative tools",
-     "Standardisation",
-     "Tag Cybercrime",
-     "digital forensics"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2026\"],\"budgetTopicActionMap\":{\"115304\":[{\"action\":\"ISF-2026-TF2-AG-CYBER-STANDARD - ISF-PJG ISF Project Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2026\":\"6200000\"},\"plannedOpeningDate\":\"2026-09-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-15\"]},{\"action\":\"ISF-2026-TF2-AG-CYBER-DIGITAL - ISF-PJG ISF Project Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2026\":\"6200000\"},\"plannedOpeningDate\":\"2026-09-15\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2026-12-15\"]}]}}"
-    ],
-    "startDate": [
-     "2026-09-15T00:00:00.000+0000"
     ],
     "deadlineModel": [
      "single-stage"
