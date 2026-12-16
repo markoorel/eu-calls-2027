@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T21:46:34Z",
+ "fetched_at": "2026-12-16T13:32:10Z",
  "source": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
  "query": {
   "bool": {
@@ -22,8 +22,8 @@
    ]
   }
  },
- "total_results": 1038,
- "topic_count": 1037,
+ "total_results": 1042,
+ "topic_count": 1041,
  "topics": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/CEF-E-2023-PCI-STUDIES.json",
@@ -2444,8 +2444,8 @@
      "43435044"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -2762,8 +2762,8 @@
      "43435136"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -3142,8 +3142,8 @@
      "43435064"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -3232,8 +3232,8 @@
      "43435064"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -3322,8 +3322,8 @@
      "43435064"
     ],
     "crossCuttingPriorities": [
-     "AI",
-     "DigitalAgenda"
+     "DigitalAgenda",
+     "AI"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -8059,8 +8059,8 @@
      "43433638"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -8086,7 +8086,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -8135,8 +8135,8 @@
      "43433350"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
@@ -8161,7 +8161,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -10459,6 +10459,208 @@
     ],
     "startDate": [
      "2026-12-09T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-CB",
+   "reference": "53472136TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-16T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "ERASMUS-EDU-2027-POL-EXP-CB",
+     "ERASMUS-EDU-2027-POL-EXP-CB"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Capacity building for advisory and support services on evidence-based school improvement"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "ERASMUS-EDU-2027-POL-EXP-CB"
+    ],
+    "callTitle": [
+     "European policy experimentations - 1st Call"
+    ],
+    "frameworkProgramme": [
+     "43353764"
+    ],
+    "identifier": [
+     "ERASMUS-EDU-2027-POL-EXP-CB"
+    ],
+    "programmeDivision": [
+     "43433286"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-11T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "ERASMUS Lump Sum Grants"
+    ],
+    "tags": [
+     "Advisory and support services",
+     "Capacity building",
+     "European policy experimentations",
+     "School improvement"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117521\":[{\"action\":\"ERASMUS-EDU-2027-POL-EXP-CB - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"30000000\"},\"plannedOpeningDate\":\"2026-12-16\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-16T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-T01-EdTech",
+   "reference": "53471676TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-16T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "ERASMUS-EDU-2027-POL-EXP-T01-EdTech",
+     "ERASMUS-EDU-2027-POL-EXP"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Developing a European quality assurance framework for educational technology (EdTech)"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "ERASMUS-EDU-2027-POL-EXP"
+    ],
+    "callTitle": [
+     "European policy experimentations - 2nd Call"
+    ],
+    "frameworkProgramme": [
+     "43353764"
+    ],
+    "identifier": [
+     "ERASMUS-EDU-2027-POL-EXP-T01-EdTech"
+    ],
+    "programmeDivision": [
+     "46281041"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-11T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "ERASMUS Lump Sum Grants"
+    ],
+    "tags": [
+     "Education technology (EdTech)",
+     "European policy experimentations",
+     "European quality assurance"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117503\":[{\"action\":\"ERASMUS-EDU-2027-POL-EXP-T02-AI - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-16\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"117502\":[{\"action\":\"ERASMUS-EDU-2027-POL-EXP-T01-EdTech - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-16\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-16T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-T02-AI",
+   "reference": "53471689TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-16T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "ERASMUS-EDU-2027-POL-EXP-T02-AI",
+     "ERASMUS-EDU-2027-POL-EXP"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "ERASMUS-EDU-2027-POL-EXP-T02-AI— Artificial Intelligence (AI) in education — Testing scalable deployments of AI for personalised learning and formative assessment in compulsory education"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "ERASMUS-EDU-2027-POL-EXP"
+    ],
+    "callTitle": [
+     "European policy experimentations - 2nd Call"
+    ],
+    "frameworkProgramme": [
+     "43353764"
+    ],
+    "identifier": [
+     "ERASMUS-EDU-2027-POL-EXP-T02-AI"
+    ],
+    "programmeDivision": [
+     "46281041"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-11T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "ERASMUS Lump Sum Grants"
+    ],
+    "tags": [
+     "Artificial Intelligence (AI) in education",
+     "Compulsory education",
+     "European policy experimentations"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117503\":[{\"action\":\"ERASMUS-EDU-2027-POL-EXP-T02-AI - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-16\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}],\"117502\":[{\"action\":\"ERASMUS-EDU-2027-POL-EXP-T01-EdTech - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2026-12-16\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-11\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-16T00:00:00.000+0000"
     ],
     "deadlineModel": [
      "single-stage"
@@ -68913,6 +69115,113 @@
     ],
     "deadlineModel": [
      "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/UCPM-2027-RESPONSE-IBA",
+   "reference": "53383611TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-16T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "UCPM-2027-RESPONSE-IBA",
+     "UCPM-2027-RESPONSE-IBA"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "UCPM response emergency actions"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "UCPM-2027-RESPONSE-IBA"
+    ],
+    "callTitle": [
+     "UCPM emergency response actions"
+    ],
+    "frameworkProgramme": [
+     "43298203"
+    ],
+    "identifier": [
+     "UCPM-2027-RESPONSE-IBA"
+    ],
+    "programmeDivision": [
+     "43298211"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-01-05T00:00:00.000+0000",
+     "2027-01-12T00:00:00.000+0000",
+     "2027-01-19T00:00:00.000+0000",
+     "2027-01-26T00:00:00.000+0000",
+     "2027-02-02T00:00:00.000+0000",
+     "2027-02-09T00:00:00.000+0000",
+     "2027-02-16T00:00:00.000+0000",
+     "2027-02-23T00:00:00.000+0000",
+     "2027-03-02T00:00:00.000+0000",
+     "2027-03-09T00:00:00.000+0000",
+     "2027-03-16T00:00:00.000+0000",
+     "2027-03-23T00:00:00.000+0000",
+     "2027-03-31T00:00:00.000+0000",
+     "2027-04-06T00:00:00.000+0000",
+     "2027-04-13T00:00:00.000+0000",
+     "2027-04-20T00:00:00.000+0000",
+     "2027-04-27T00:00:00.000+0000",
+     "2027-05-04T00:00:00.000+0000",
+     "2027-05-11T00:00:00.000+0000",
+     "2027-05-18T00:00:00.000+0000",
+     "2027-05-25T00:00:00.000+0000",
+     "2027-06-01T00:00:00.000+0000",
+     "2027-06-08T00:00:00.000+0000",
+     "2027-06-15T00:00:00.000+0000",
+     "2027-06-22T00:00:00.000+0000",
+     "2027-06-29T00:00:00.000+0000",
+     "2027-07-06T00:00:00.000+0000",
+     "2027-07-13T00:00:00.000+0000",
+     "2027-07-27T00:00:00.000+0000",
+     "2027-08-03T00:00:00.000+0000",
+     "2027-08-10T00:00:00.000+0000",
+     "2027-08-17T00:00:00.000+0000",
+     "2027-08-24T00:00:00.000+0000",
+     "2027-08-31T00:00:00.000+0000",
+     "2027-09-14T00:00:00.000+0000",
+     "2027-09-21T00:00:00.000+0000",
+     "2027-09-28T00:00:00.000+0000",
+     "2027-10-05T00:00:00.000+0000",
+     "2027-10-12T00:00:00.000+0000",
+     "2027-10-19T00:00:00.000+0000",
+     "2027-10-26T00:00:00.000+0000",
+     "2027-11-03T00:00:00.000+0000",
+     "2027-11-09T00:00:00.000+0000",
+     "2027-11-16T00:00:00.000+0000",
+     "2027-11-23T00:00:00.000+0000",
+     "2027-12-01T00:00:00.000+0000",
+     "2027-12-07T00:00:00.000+0000",
+     "2027-12-14T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "UCPM Emergency Response Actions"
+    ],
+    "tags": [],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117421\":[{\"action\":\"UCPM-2027-RESPONSE-IBA - UCPM-ER UCPM Emergency Response Actions\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"29680000\"},\"plannedOpeningDate\":\"2026-12-16\",\"deadlineModel\":\"multiple cut-off\",\"deadlineDates\":[\"2027-01-05\",\"2027-01-12\",\"2027-01-19\",\"2027-01-26\",\"2027-02-02\",\"2027-02-09\",\"2027-02-16\",\"2027-02-23\",\"2027-03-02\",\"2027-03-09\",\"2027-03-16\",\"2027-03-23\",\"2027-03-31\",\"2027-04-06\",\"2027-04-13\",\"2027-04-20\",\"2027-04-27\",\"2027-05-04\",\"2027-05-11\",\"2027-05-18\",\"2027-05-25\",\"2027-06-01\",\"2027-06-08\",\"2027-06-15\",\"2027-06-22\",\"2027-06-29\",\"2027-07-06\",\"2027-07-13\",\"2027-07-27\",\"2027-08-03\",\"2027-08-10\",\"2027-08-17\",\"2027-08-24\",\"2027-08-31\",\"2027-09-14\",\"2027-09-21\",\"2027-09-28\",\"2027-10-05\",\"2027-10-12\",\"2027-10-19\",\"2027-10-26\",\"2027-11-03\",\"2027-11-09\",\"2027-11-16\",\"2027-11-23\",\"2027-12-01\",\"2027-12-07\",\"2027-12-14\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-16T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "multiple cut-off"
     ],
     "status": [
      "31094502"
