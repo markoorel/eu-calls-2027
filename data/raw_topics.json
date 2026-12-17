@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T13:32:10Z",
+ "fetched_at": "2026-12-17T08:31:16Z",
  "source": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
  "query": {
   "bool": {
@@ -22,8 +22,8 @@
    ]
   }
  },
- "total_results": 1042,
- "topic_count": 1041,
+ "total_results": 1048,
+ "topic_count": 1047,
  "topics": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/CEF-E-2023-PCI-STUDIES.json",
@@ -1513,6 +1513,464 @@
     ],
     "status": [
      "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-CITIZENS-TOWN-NT",
+   "reference": "53159062TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-17T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "CERV-2027-CITIZENS-TOWN-NT",
+     "CERV-2027-CITIZENS-TOWN-NT",
+     "Cultural diversity and heritage",
+     "Democracy",
+     "Democratic engagement and civic participation",
+     "Discrimination",
+     "EU citizenship rights",
+     "European identity",
+     "Gender",
+     "Local authorities",
+     "Local governance",
+     "Migration",
+     "Minorities",
+     "New European Bauhaus initiative",
+     "Preventing and combating all forms of violence against children",
+     "Roma",
+     "Social Inclusion",
+     "Solidarity"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Networks of Towns"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "CERV-2027-CITIZENS-TOWN-NT"
+    ],
+    "callTitle": [
+     "NETWORKS OF TOWNS 2027"
+    ],
+    "frameworkProgramme": [
+     "43251589"
+    ],
+    "identifier": [
+     "CERV-2027-CITIZENS-TOWN-NT"
+    ],
+    "programmeDivision": [
+     "43437677"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-17T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "CERV Lump Sum Grants"
+    ],
+    "tags": [
+     "cities",
+     "citizens",
+     "cooperation",
+     "municipalities",
+     "networks of towns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117163\":[{\"action\":\"CERV-2027-CITIZENS-TOWN-NT - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2026-12-17\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-17\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-17T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094502"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DISA",
+   "reference": "53044265TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-22T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "CERV-2027-EQUAL-DISA",
+     "CERV-2027-EQUAL",
+     "Disabilities",
+     "Inclusion"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Promoting the rights of persons with disabilities."
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "CERV-2027-EQUAL"
+    ],
+    "callTitle": [
+     "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination"
+    ],
+    "frameworkProgramme": [
+     "43251589"
+    ],
+    "identifier": [
+     "CERV-2027-EQUAL-DISA"
+    ],
+    "programmeDivision": [
+     "43422638",
+     "43422668"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-05-20T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "CERV Lump Sum Grants"
+    ],
+    "tags": [
+     "Centres for Independent Living",
+     "EU Alliance for independent living",
+     "Independent living",
+     "Rights for persons with disabilities",
+     "Rights of persons with disabilities"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116821\":[{\"action\":\"CERV-2027-EQUAL-DISA - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-DIVERSITYMGT - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-LGBTIQ - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RACI-DISC - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RESTRICTED - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-22T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DIVERSITYMGT",
+   "reference": "53044304TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-22T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "CERV-2027-EQUAL-DIVERSITYMGT",
+     "CERV-2027-EQUAL",
+     "Inclusion"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Promoting diversity management and inclusion in public and private sector workplaces."
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "CERV-2027-EQUAL"
+    ],
+    "callTitle": [
+     "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination"
+    ],
+    "frameworkProgramme": [
+     "43251589"
+    ],
+    "identifier": [
+     "CERV-2027-EQUAL-DIVERSITYMGT"
+    ],
+    "programmeDivision": [
+     "43422638",
+     "43422652"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-05-20T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "CERV Lump Sum Grants"
+    ],
+    "tags": [
+     "diversity and inclusion",
+     "diversity management",
+     "inclusive workplaces"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116821\":[{\"action\":\"CERV-2027-EQUAL-DISA - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-DIVERSITYMGT - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-LGBTIQ - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RACI-DISC - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RESTRICTED - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-22T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-LGBTIQ",
+   "reference": "53044258TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-22T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "CERV-2027-EQUAL-LGBTIQ",
+     "CERV-2027-EQUAL",
+     "Discrimination",
+     "Equality",
+     "LGBTQ+"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Fighting discrimination against LGBTIQ people, promoting LGBTIQ equality and increasing the protection and safety of LGBTIQ people."
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "CERV-2027-EQUAL"
+    ],
+    "callTitle": [
+     "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination"
+    ],
+    "frameworkProgramme": [
+     "43251589"
+    ],
+    "identifier": [
+     "CERV-2027-EQUAL-LGBTIQ"
+    ],
+    "programmeDivision": [
+     "43422638",
+     "43422652"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-05-20T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "CERV Lump Sum Grants"
+    ],
+    "tags": [
+     "LGBTI",
+     "LGBTIQ",
+     "LGBTIQ+ Equality Strategy",
+     "biphobia",
+     "bisexual",
+     "discrimination",
+     "gay",
+     "gender expression",
+     "gender hate",
+     "gender identity",
+     "homophobia",
+     "homosexual rights",
+     "intersex",
+     "lesbian",
+     "rainbow families",
+     "sex characteristics",
+     "sexual orientation",
+     "transgender",
+     "transsexual rights"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116821\":[{\"action\":\"CERV-2027-EQUAL-DISA - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-DIVERSITYMGT - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-LGBTIQ - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RACI-DISC - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RESTRICTED - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-22T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-RACI-DISC",
+   "reference": "53044278TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-22T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "CERV-2027-EQUAL-RACI-DISC",
+     "CERV-2027-EQUAL",
+     "Discrimination",
+     "Racism, xenophobia, and other forms of intolerance",
+     "Roma",
+     "Roma integration"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Fighting racism, xenophobia and other forms of intolerance, including antigypsyism and anti-Black and anti-Asian racism, and promoting equality for racialised people."
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "CERV-2027-EQUAL"
+    ],
+    "callTitle": [
+     "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination"
+    ],
+    "frameworkProgramme": [
+     "43251589"
+    ],
+    "identifier": [
+     "CERV-2027-EQUAL-RACI-DISC"
+    ],
+    "programmeDivision": [
+     "43422638",
+     "43422652"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-05-20T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "CERV Lump Sum Grants"
+    ],
+    "tags": [
+     "EU Anti-Racism Strategy",
+     "EU Roma strategic framework",
+     "Racial Equality Directive",
+     "Roma equality",
+     "Roma inclusion",
+     "Roma participation",
+     "afrophobia",
+     "anti-Asian racism",
+     "anti-Black racism",
+     "antigypsyism",
+     "ethnic origin",
+     "fundamental rights",
+     "multiple discrimination",
+     "racial origin",
+     "structural racism",
+     "systemic racism"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116821\":[{\"action\":\"CERV-2027-EQUAL-DISA - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-DIVERSITYMGT - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-LGBTIQ - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RACI-DISC - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RESTRICTED - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-22T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-RESTRICTED",
+   "reference": "53044272TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-22T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "CERV-2027-EQUAL-RESTRICTED",
+     "CERV-2027-EQUAL",
+     "Discrimination",
+     "Equality",
+     "LGBTQ+",
+     "Racism, xenophobia, and other forms of intolerance",
+     "Roma"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Supporting public authorities in promoting equality and combating racism, xenophobia, antigypsyism, LGBTIQ-phobia and all other forms of intolerance and discrimination, including intersectional discrimination."
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "CERV-2027-EQUAL"
+    ],
+    "callTitle": [
+     "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination"
+    ],
+    "frameworkProgramme": [
+     "43251589"
+    ],
+    "identifier": [
+     "CERV-2027-EQUAL-RESTRICTED"
+    ],
+    "programmeDivision": [
+     "43422638",
+     "43422652"
+    ],
+    "crossCuttingPriorities": [],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-05-20T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "CERV Lump Sum Grants"
+    ],
+    "tags": [
+     "Racial Equality Directive",
+     "equality action plans",
+     "equality bodies",
+     "equality data",
+     "equality strategies"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116821\":[{\"action\":\"CERV-2027-EQUAL-DISA - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-DIVERSITYMGT - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-LGBTIQ - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RACI-DISC - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RESTRICTED - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]}]}}"
+    ],
+    "startDate": [
+     "2026-12-22T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
     ]
    }
   },
@@ -11846,7 +12304,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -11994,7 +12452,7 @@
     ],
     "tags": [],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117321\":[{\"action\":\"ERASMUS-SPORT-2027-SSCP - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"69243000\"},\"plannedOpeningDate\":\"2026-12-17\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-09\"]},{\"action\":\"ERASMUS-SPORT-2027-SCP - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"69243000\"},\"plannedOpeningDate\":\"2026-12-17\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-09\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117321\":[{\"action\":\"ERASMUS-SPORT-2027-SCP - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"69243000\"},\"plannedOpeningDate\":\"2026-12-17\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-09\"]},{\"action\":\"ERASMUS-SPORT-2027-SSCP - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"69243000\"},\"plannedOpeningDate\":\"2026-12-17\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-09\"]}]}}"
     ],
     "startDate": [
      "2026-12-17T00:00:00.000+0000"
@@ -12003,7 +12461,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -12145,7 +12603,7 @@
     ],
     "tags": [],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117321\":[{\"action\":\"ERASMUS-SPORT-2027-SSCP - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"69243000\"},\"plannedOpeningDate\":\"2026-12-17\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-09\"]},{\"action\":\"ERASMUS-SPORT-2027-SCP - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"69243000\"},\"plannedOpeningDate\":\"2026-12-17\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-09\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117321\":[{\"action\":\"ERASMUS-SPORT-2027-SCP - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"69243000\"},\"plannedOpeningDate\":\"2026-12-17\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-09\"]},{\"action\":\"ERASMUS-SPORT-2027-SSCP - ERASMUS-LS ERASMUS Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"69243000\"},\"plannedOpeningDate\":\"2026-12-17\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-03-09\"]}]}}"
     ],
     "startDate": [
      "2026-12-17T00:00:00.000+0000"
@@ -12154,7 +12612,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
