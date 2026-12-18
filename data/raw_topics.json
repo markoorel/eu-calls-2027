@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T08:31:16Z",
+ "fetched_at": "2026-12-18T08:24:33Z",
  "source": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
  "query": {
   "bool": {
@@ -22,8 +22,8 @@
    ]
   }
  },
- "total_results": 1048,
- "topic_count": 1047,
+ "total_results": 1067,
+ "topic_count": 1066,
  "topics": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/CEF-E-2023-PCI-STUDIES.json",
@@ -57105,6 +57105,1336 @@
     ],
     "deadlineModel": [
      "two-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-01",
+   "reference": "53579246TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-B-01",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Future Networks and Services Flagship"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-B-01"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Research and Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-02",
+   "reference": "53579269TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-B-02",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Neuromorphic Communications"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-B-02"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Research and Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-03",
+   "reference": "53579292TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-B-03",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Quantum Internet"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-B-03"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Research and Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-04",
+   "reference": "53579315TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-B-04",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Electromagnetic Continuum innovations"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-B-04"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Research and Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-05",
+   "reference": "53579338TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-B-05",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Wireless Communications"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-B-05"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Research and Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06",
+   "reference": "53579361TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-B-06",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Optical Connectivity for Massive AI"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-B-06"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Research and Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-07",
+   "reference": "53579384TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-B-07",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Security and Resilience by Design for Sovereign Next-Generation Connected Digital Fabrics"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-B-07"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Research and Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-08",
+   "reference": "53579407TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-B-08",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "End-to-end AI-native Smart Networks and Services"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-B-08"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Research and Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-09",
+   "reference": "53579430TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-B-09",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "EU-Taiwan Cooperation on architectures and technologies for AI enhanced RAN"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-B-09"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Research and Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-C-01",
+   "reference": "53579453TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-C-01",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Front End Module (FEM) for 6G – Phase 3"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-C-01"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-C-02",
+   "reference": "53579476TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-C-02",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Quantum Enhanced Connectivity"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-C-02"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Research and Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-CSA-01",
+   "reference": "53579499TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-CSA-01",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "SNS Operational CSA"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-CSA-01"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Coordination and Support Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-CSA-02",
+   "reference": "53579522TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-CSA-02",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "ITU-R IMT-2030 European Evaluation"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-CSA-02"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Coordination and Support Actions"
+    ],
+    "tags": [
+     "6g",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-01",
+   "reference": "53579545TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-D-01",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Network-Native Media Services: Enabling Real-Time Immersive Communications in 6G"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-D-01"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-02",
+   "reference": "53579568TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-D-02",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Smart Industry"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-D-02"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-03",
+   "reference": "53579592TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-D-03",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Non-Terrestrial Networks (NTN)"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-D-03"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-04",
+   "reference": "53579638TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-D-04",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Telco AI Platform. A sovereign and vendor-agnostic European telco edge platform"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-D-04"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-05",
+   "reference": "53579661TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-D-05",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "ISAC for public policies"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-D-05"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
+    ],
+    "status": [
+     "31094501"
+    ]
+   }
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-06",
+   "reference": "53579684TOPICSen",
+   "metadata": {
+    "es_SortDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "keywords": [
+     "HORIZON-JU-SNS-2027-STREAM-D-06",
+     "HORIZON-JU-SNS-2027",
+     "Communication engineering and systems telecommunications"
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Quantum Safe Security Project"
+    ],
+    "type": [
+     "1"
+    ],
+    "callIdentifier": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "callTitle": [
+     "HORIZON-JU-SNS-2027"
+    ],
+    "frameworkProgramme": [
+     "43108390"
+    ],
+    "identifier": [
+     "HORIZON-JU-SNS-2027-STREAM-D-06"
+    ],
+    "programmeDivision": [
+     "43120203",
+     "43120193",
+     "43108541"
+    ],
+    "crossCuttingPriorities": [
+     "DigitalAgenda",
+     "AI"
+    ],
+    "programmePeriod": [
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-04-15T00:00:00.000+0000"
+    ],
+    "typesOfAction": [
+     "HORIZON JU Innovation Actions"
+    ],
+    "tags": [
+     "6G",
+     "smart networks and services",
+     "sns"
+    ],
+    "budgetOverview": [
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"117761\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-06 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117760\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-03 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":18000000,\"maxContribution\":18000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117762\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-04 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117745\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-01 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":20000000,\"maxContribution\":20000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117744\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-08 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":13000000,\"maxContribution\":13000000,\"budgetYearMap\":{\"2027\":\"13000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117747\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-03 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117746\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117749\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-05 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117748\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-04 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117751\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-01 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117750\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-05 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117753\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-07 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117752\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-06 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":12000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"12000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117755\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-CSA-02 - HORIZON-JU-CSA HORIZON JU Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":1000000,\"maxContribution\":1000000,\"budgetYearMap\":{\"2027\":\"1000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117754\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-02 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117757\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-B-09 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"7000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117756\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-D-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117759\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-02 - HORIZON-JU-RIA HORIZON JU Research and Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}],\"117758\":[{\"action\":\"HORIZON-JU-SNS-2027-STREAM-C-01 - HORIZON-JU-IA HORIZON JU Innovation Actions\",\"expectedGrants\":1,\"minContribution\":15000000,\"maxContribution\":15000000,\"budgetYearMap\":{\"2027\":\"15000000\"},\"plannedOpeningDate\":\"2027-01-14\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-04-15\"]}]}}"
+    ],
+    "startDate": [
+     "2027-01-14T00:00:00.000+0000"
+    ],
+    "deadlineModel": [
+     "single-stage"
     ],
     "status": [
      "31094501"
