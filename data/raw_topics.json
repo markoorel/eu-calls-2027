@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T08:17:00Z",
+ "fetched_at": "2026-12-21T09:02:29Z",
  "source": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
  "query": {
   "bool": {
@@ -1568,8 +1568,8 @@
      "43437677"
     ],
     "crossCuttingPriorities": [
-     "DigitalAgenda",
-     "AI"
+     "AI",
+     "DigitalAgenda"
     ],
     "programmePeriod": [
      "2021 - 2027"
