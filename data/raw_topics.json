@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T09:02:29Z",
+ "fetched_at": "2026-12-22T09:01:14Z",
  "source": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
  "query": {
   "bool": {
@@ -22,8 +22,8 @@
    ]
   }
  },
- "total_results": 1067,
- "topic_count": 1066,
+ "total_results": 1066,
+ "topic_count": 1065,
  "topics": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/CEF-E-2023-PCI-STUDIES.json",
@@ -1657,7 +1657,7 @@
      "Rights of persons with disabilities"
     ],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116821\":[{\"action\":\"CERV-2027-EQUAL-DISA - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-DIVERSITYMGT - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-LGBTIQ - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RACI-DISC - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RESTRICTED - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116821\":[{\"action\":\"CERV-2027-EQUAL-DISA - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-DIVERSITYMGT - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RACI-DISC - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-LGBTIQ - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RESTRICTED - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]}]}}"
     ],
     "startDate": [
      "2026-12-22T00:00:00.000+0000"
@@ -1666,7 +1666,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -1723,7 +1723,7 @@
      "inclusive workplaces"
     ],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116821\":[{\"action\":\"CERV-2027-EQUAL-DISA - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-DIVERSITYMGT - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-LGBTIQ - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RACI-DISC - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RESTRICTED - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116821\":[{\"action\":\"CERV-2027-EQUAL-DISA - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-DIVERSITYMGT - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RACI-DISC - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-LGBTIQ - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RESTRICTED - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]}]}}"
     ],
     "startDate": [
      "2026-12-22T00:00:00.000+0000"
@@ -1732,7 +1732,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -1807,7 +1807,7 @@
      "transsexual rights"
     ],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116821\":[{\"action\":\"CERV-2027-EQUAL-DISA - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-DIVERSITYMGT - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-LGBTIQ - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RACI-DISC - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RESTRICTED - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116821\":[{\"action\":\"CERV-2027-EQUAL-DISA - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-DIVERSITYMGT - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RACI-DISC - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-LGBTIQ - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RESTRICTED - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]}]}}"
     ],
     "startDate": [
      "2026-12-22T00:00:00.000+0000"
@@ -1816,7 +1816,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -1889,7 +1889,7 @@
      "systemic racism"
     ],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116821\":[{\"action\":\"CERV-2027-EQUAL-DISA - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-DIVERSITYMGT - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-LGBTIQ - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RACI-DISC - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RESTRICTED - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116821\":[{\"action\":\"CERV-2027-EQUAL-DISA - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-DIVERSITYMGT - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RACI-DISC - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-LGBTIQ - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RESTRICTED - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]}]}}"
     ],
     "startDate": [
      "2026-12-22T00:00:00.000+0000"
@@ -1898,7 +1898,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -1961,7 +1961,7 @@
      "equality strategies"
     ],
     "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116821\":[{\"action\":\"CERV-2027-EQUAL-DISA - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-DIVERSITYMGT - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-LGBTIQ - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RACI-DISC - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RESTRICTED - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]}]}}"
+     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"116821\":[{\"action\":\"CERV-2027-EQUAL-DISA - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-DIVERSITYMGT - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RACI-DISC - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-LGBTIQ - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]},{\"action\":\"CERV-2027-EQUAL-RESTRICTED - CERV-LS CERV Lump Sum Grants\",\"expectedGrants\":0,\"minContribution\":0,\"maxContribution\":0,\"budgetYearMap\":{\"2027\":\"18200000\"},\"plannedOpeningDate\":\"2026-12-22\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-05-20\"]}]}}"
     ],
     "startDate": [
      "2026-12-22T00:00:00.000+0000"
@@ -1970,7 +1970,7 @@
      "single-stage"
     ],
     "status": [
-     "31094501"
+     "31094502"
     ]
    }
   },
@@ -61343,84 +61343,6 @@
     ],
     "budgetOverview": [
      "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"113099\":[{\"action\":\"HORIZON-MISS-2027-04-CIT-CCRI-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"22500000\"},\"plannedOpeningDate\":\"2027-02-09\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-10-07\"]}],\"113098\":[{\"action\":\"HORIZON-MISS-2027-04-CIT-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":9000000,\"maxContribution\":9000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-02-09\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-10-07\"]}],\"113101\":[{\"action\":\"HORIZON-MISS-2027-04-CIT-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-02-09\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-10-07\"]}],\"113100\":[{\"action\":\"HORIZON-MISS-2027-04-CIT-02 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-02-09\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-10-07\"]}]}}"
-    ],
-    "startDate": [
-     "2027-02-09T00:00:00.000+0000"
-    ],
-    "deadlineModel": [
-     "single-stage"
-    ],
-    "status": [
-     "31094501"
-    ]
-   }
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-05",
-   "reference": "50139644TOPICSen",
-   "metadata": {
-    "es_SortDate": [
-     "2027-02-09T00:00:00.000+0000"
-    ],
-    "keywords": [
-     "HORIZON-MISS-2027-04-CIT-05",
-     "HORIZON-MISS-2027-04",
-     "Competitiveness, innovation, research and development",
-     "Decarbonisation",
-     "Green procurement",
-     "Innovative procurement"
-    ],
-    "language": [
-     "en"
-    ],
-    "title": [
-     "Boosting the transformation towards climate-neutral cities, the net-zero economy and open strategic autonomy through Pre-Commercial Procurement (PCP)"
-    ],
-    "type": [
-     "1"
-    ],
-    "callIdentifier": [
-     "HORIZON-MISS-2027-04"
-    ],
-    "callTitle": [
-     "Supporting the implementation of the Climate-Neutral and Smart Cities Mission"
-    ],
-    "frameworkProgramme": [
-     "43108390"
-    ],
-    "identifier": [
-     "HORIZON-MISS-2027-04-CIT-05"
-    ],
-    "programmeDivision": [
-     "43108390",
-     "43108541",
-     "43120821"
-    ],
-    "crossCuttingPriorities": [
-     "InnovationProcurement",
-     "AI",
-     "DigitalAgenda"
-    ],
-    "programmePeriod": [
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2027-10-07T00:00:00.000+0000"
-    ],
-    "typesOfAction": [
-     "HORIZON Pre-commercial Procurement"
-    ],
-    "tags": [
-     "Innovation Procurement",
-     "Pre-Commercial Procurement",
-     "climate-neutral cities",
-     "competitiveness",
-     "decarbonisation",
-     "net-zero technologies",
-     "open strategic autonomy"
-    ],
-    "budgetOverview": [
-     "{\"budgetYearsColumns\":[\"2027\"],\"budgetTopicActionMap\":{\"113099\":[{\"action\":\"HORIZON-MISS-2027-04-CIT-CCRI-04 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":7500000,\"maxContribution\":7500000,\"budgetYearMap\":{\"2027\":\"22500000\"},\"plannedOpeningDate\":\"2027-02-09\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-10-07\"]}],\"113098\":[{\"action\":\"HORIZON-MISS-2027-04-CIT-03 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":2,\"minContribution\":9000000,\"maxContribution\":9000000,\"budgetYearMap\":{\"2027\":\"18000000\"},\"plannedOpeningDate\":\"2027-02-09\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-10-07\"]}],\"113101\":[{\"action\":\"HORIZON-MISS-2027-04-CIT-01 - HORIZON-IA HORIZON Innovation Actions\",\"expectedGrants\":3,\"minContribution\":7000000,\"maxContribution\":7000000,\"budgetYearMap\":{\"2027\":\"20000000\"},\"plannedOpeningDate\":\"2027-02-09\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-10-07\"]}],\"113100\":[{\"action\":\"HORIZON-MISS-2027-04-CIT-02 - HORIZON-CSA HORIZON Coordination and Support Actions\",\"expectedGrants\":1,\"minContribution\":5000000,\"maxContribution\":5000000,\"budgetYearMap\":{\"2027\":\"5000000\"},\"plannedOpeningDate\":\"2027-02-09\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-10-07\"]}],\"113102\":[{\"action\":\"HORIZON-MISS-2027-04-CIT-05 - HORIZON-PCP HORIZON Pre-commercial Procurement\",\"expectedGrants\":3,\"minContribution\":7000000,\"maxContribution\":12000000,\"budgetYearMap\":{\"2027\":\"26823812\"},\"plannedOpeningDate\":\"2027-02-09\",\"deadlineModel\":\"single-stage\",\"deadlineDates\":[\"2027-10-07\"]}]}}"
     ],
     "startDate": [
      "2027-02-09T00:00:00.000+0000"
